@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strategic Risk Outlook 2027 — Frontline Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="description" content="Maritime, energy and European security: Frontline Brief&#x27;s first annual risk report. Six chapters, one risk matrix, ten key judgements for 2027.">
+<link rel="canonical" href="https://frontlinebrief.org/strategic-risk-outlook-2027.html">
+<meta property="og:title" content="Strategic Risk Outlook 2027 — Frontline Brief">
+<meta property="og:description" content="Maritime, energy and European security: Frontline Brief&#x27;s first annual risk report. Six chapters, one risk matrix, ten key judgements for 2027.">
+<meta property="og:image" content="https://frontlinebrief.org/assets/og-default.jpg">
+<style>
+:root{--navy:#0D1B2A;--steel:#1E3A5F;--cold:#F0F4F8;--amber:#E8A020;--muted:#8A9BB0;--border:rgba(138,155,176,0.2);--teal:#4FD1C5;--purple:#9F7AEA;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--cold);line-height:1.7;}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 48px;border-bottom:.5px solid var(--border);position:sticky;top:0;z-index:100;background:var(--navy);}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.logo-icon{width:28px;height:28px;border:1.5px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;}
+.rring{position:absolute;border:1px solid var(--amber);border-radius:50%;opacity:0;animation:rp 2.4s ease-out infinite;}
+.rring:nth-child(1){width:28px;height:28px;animation-delay:0s;}
+.rring:nth-child(2){width:46px;height:46px;animation-delay:.8s;}
+.rring:nth-child(3){width:64px;height:64px;animation-delay:1.6s;}
+@keyframes rp{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.4)}}
+.ldot{width:6px;height:6px;background:var(--amber);border-radius:50%;z-index:1;}
+.ltext{display:flex;flex-direction:column;line-height:1;}
+.lmain{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;letter-spacing:.08em;color:var(--cold);text-transform:uppercase;}
+.lsub{font-size:8px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;margin-top:3px;}
+.nav-back{font-size:12px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:6px;}
+.nav-back:hover{color:var(--cold);}
+.hero-img{width:100%;max-width:860px;margin:0 auto;display:block;padding:32px 48px 0;}.hero-img img{width:100%;border-radius:10px;border:.5px solid var(--border);}
+.hero{padding:40px 48px 48px;max-width:860px;margin:0 auto;}
+.article-meta{display:flex;align-items:center;gap:14px;margin-bottom:24px;flex-wrap:wrap;}
+.meta-tag{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(232,160,32,.12);color:var(--amber);border:.5px solid rgba(232,160,32,.3);}
+.meta-sub{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(79,209,197,.1);color:var(--teal);border:.5px solid rgba(79,209,197,.3);}
+.meta-date,.meta-read{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;}
+.article-title{font-family:'Playfair Display',serif;font-size:44px;font-weight:700;line-height:1.1;margin-bottom:16px;}
+.article-title em{font-style:italic;color:var(--amber);}
+.article-subtitle{font-size:18px;font-weight:300;color:var(--muted);line-height:1.7;max-width:640px;margin-bottom:32px;}
+.article-byline{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:.5px solid var(--border);border-bottom:.5px solid var(--border);}
+.byline-avatar{width:36px;height:36px;border-radius:50%;background:var(--steel);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--amber);flex-shrink:0;}
+.byline-name{font-size:13px;font-weight:500;color:var(--cold);}
+.byline-role{font-size:12px;color:var(--muted);}
+.carousel{max-width:860px;margin:0 auto;padding:0 48px 40px;}
+.carousel-wrap{width:100%;max-width:480px;margin:0 auto;}
+.carousel-frame{position:relative;border-radius:10px;overflow:hidden;border:.5px solid var(--border);background:var(--steel);width:100%;}
+.carousel-track{display:flex;flex-wrap:nowrap;width:200%;transition:transform .4s ease;will-change:transform;}
+.cslide{width:50%;flex-shrink:0;}
+.cslide img{width:100%;height:auto;display:block;}
+.carousel-nav{display:flex;justify-content:center;gap:8px;margin-top:14px;}
+.cdot{width:8px;height:8px;border-radius:50%;background:var(--border);border:none;cursor:pointer;transition:background .2s;}
+.cdot.active{background:var(--amber);}
+.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(13,27,42,.55);border:.5px solid var(--border);color:var(--cold);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;}
+.carousel-arrow.prev{left:10px;}
+.carousel-arrow.next{right:10px;}
+.specs-grid{max-width:860px;margin:0 auto;padding:0 48px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.spec-card{background:rgba(30,58,95,.35);border-radius:10px;padding:20px;border:.5px solid rgba(138,155,176,.12);text-align:center;}
+.spec-label{font-size:10px;color:var(--amber);letter-spacing:.14em;font-weight:600;text-transform:uppercase;margin-bottom:8px;}
+.spec-val{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--cold);line-height:1.1;}
+.spec-note{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.4;}
+.article-body{max-width:680px;margin:0 auto;padding:0 48px 64px;}
+.lang-toggle{display:flex;gap:4px;margin-bottom:40px;}
+.lt{font-size:11px;font-weight:500;padding:5px 14px;border-radius:20px;border:.5px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s;}
+.lt.active{background:var(--amber);color:var(--navy);border-color:var(--amber);}
+.lang-section{display:none;}
+.lang-section.active{display:block;}
+h2{font-family:'Playfair Display',serif;font-size:26px;font-weight:600;color:var(--cold);margin:40px 0 16px;}
+p{font-size:16px;color:rgba(240,244,248,.85);margin-bottom:20px;line-height:1.85;}
+ul.policy-list{list-style:none;padding:0;margin:0 0 20px 0;}
+ul.policy-list li{font-size:16px;color:rgba(240,244,248,.85);line-height:1.85;margin-bottom:14px;padding-left:24px;position:relative;}
+ul.policy-list li::before{content:'—';position:absolute;left:0;color:var(--amber);font-weight:700;}
+ul.policy-list li strong{color:var(--cold);font-weight:600;}
+.pull-quote{border-left:3px solid var(--amber);padding:16px 24px;margin:32px 0;background:rgba(232,160,32,.06);border-radius:0 8px 8px 0;}
+.pull-quote p{font-family:'Playfair Display',serif;font-size:20px;font-style:italic;color:var(--cold);margin:0;line-height:1.5;}
+.sources{max-width:680px;margin:0 auto;padding:32px 48px 48px;border-top:.5px solid var(--border);}
+.sources-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.sources p{font-size:12px;color:var(--muted);margin-bottom:6px;}
+footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.foot-brand{font-family:'Playfair Display',serif;font-size:13px;font-weight:600;}
+.foot-txt{font-size:10px;color:var(--muted);}
+@media(max-width:768px){nav{padding:14px 20px;}.hero,.specs-grid,.article-body,.sources,.carousel,.hero-img{padding-left:20px;padding-right:20px;}.article-title{font-size:30px;}.specs-grid{grid-template-columns:1fr;}footer{padding:20px;}}
+.article-body a{color:var(--amber);}
+.chlist{list-style:none;padding:0;margin:12px 0 28px}
+.chlist li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid rgba(128,128,128,.25);border-radius:8px;margin:8px 0}
+.chlist .n{font-weight:700;color:var(--amber);margin-right:10px}
+.chlist .st{font-size:12px;white-space:nowrap;opacity:.8}
+.obox{border:1px solid rgba(232,160,32,.5);border-radius:12px;padding:22px;margin:28px 0;background:rgba(232,160,32,.05)}
+.obox label{display:block;font-size:13px;margin:12px 0 4px;opacity:.85}
+.obox input{width:100%;padding:10px 12px;border-radius:6px;border:1px solid rgba(128,128,128,.4);background:transparent;color:inherit;font-size:15px;box-sizing:border-box}
+.obox button{margin-top:16px;background:#E8A020;color:#0D1B2A;border:0;border-radius:6px;padding:11px 22px;font-weight:700;font-size:15px;cursor:pointer}
+.obox .pv{font-size:12px;opacity:.7;margin-top:12px}
+.obox .okmsg{display:none;font-weight:600;color:var(--amber)}
+</style>
+<body>
+<nav>
+  <a class="logo" href="index.html">
+    <img class="logo-mark" src="assets/logo-fb-light.png" alt="Frontline Brief" width="51" height="34" style="display:block;height:34px;width:auto;flex-shrink:0"><span class="logo-sep" style="width:2px;height:30px;background:#A8242A;display:block;flex-shrink:0"></span>
+    <div class="ltext"><span class="lmain">Frontline Brief</span><span class="lsub">Geopolitics · Security · Strategic Risk</span></div>
+  </a>
+  <a class="nav-back" href="index.html"><i class="ti ti-arrow-left"></i> <span id="h-back">Back to All Articles</span></a>
+</nav>
+<section class="hero">
+  <div class="article-meta"><span class="meta-tag" id="h-kick">Coming January 2027</span></div>
+  <h1 class="article-title" id="h-title">Strategic Risk Outlook 2027</h1>
+  <p class="article-subtitle" id="h-lead">Maritime, energy and European security: Frontline Brief&#x27;s first annual risk report. Six chapters, one risk matrix, ten key judgements for 2027.</p>
+</section>
+<div class="article-body">
+  <div class="lang-toggle">
+    <button class="lt active" onclick="setLang('en',this)">EN</button>
+    <button class="lt" onclick="setLang('el',this)">ΕΛ</button>
+    <button class="lt" onclick="setLang('fr',this)">FR</button>
+    <button class="lt" onclick="setLang('da',this)">DA</button>
+    <button class="lt" onclick="setLang('sv',this)">SV</button>
+  </div>
+<div id="lang-en" class="lang-section active" lang="en"><h2>What the report covers</h2><p>A 20–25 page PDF in English, with the same method as our risk outlooks: key judgements, drivers, risk matrix, scenarios and indicators to watch. Written from open sources, with a focus on Europe, the Eastern Mediterranean and Greece.</p><h2>Chapters</h2><ul class="chlist"><li><span><span class="n">1</span><a href="red-sea-fragile-return-shipping-risk-2027.html">The Red Sea: a fragile return</a></span><span class="st">Read now</span></li><li><span><span class="n">2</span><a href="hormuz-strait-closed-risk-outlook-2027.html">Hormuz: a strait that will not reopen</a></span><span class="st">Read now</span></li><li><span><span class="n">3</span><a href="subsea-cables-seabed-war-baltic-crete-2027.html">The war on the seabed: subsea cables</a></span><span class="st">Read now</span></li><li><span><span class="n">4</span>GPS jamming and cyber attacks at sea</span><span class="st">Coming soon</span></li><li><span><span class="n">5</span>Greece as a strategic logistics hub</span><span class="st">Coming soon</span></li><li><span><span class="n">6</span>European defence 2030: ambition vs capability</span><span class="st">Coming soon</span></li></ul><div class="obox"><h2 style="margin-top:0">Get the report when it is published</h2><p>Leave your email and we will send you the PDF on release day. One email, no spam; you can ask to be removed at any time.</p>
+<form name="outlook-2027" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/strategic-risk-outlook-2027.html?subscribed=1">
+<input type="hidden" name="form-name" value="outlook-2027"><input type="hidden" name="lang" value="en">
+<p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+<label>Email</label><input type="email" name="email" required>
+<label>Name (optional)</label><input type="text" name="name">
+<label>Organisation (optional)</label><input type="text" name="organisation">
+<button type="submit">Notify me</button>
+<p class="pv">We use your email only to send you this report and, if you agree, future Frontline Brief reports.</p></form><p class="okmsg">Thank you — we will email you the report when it is published.</p></div></div>
+<div id="lang-el" class="lang-section" lang="el"><h2>Τι περιλαμβάνει</h2><p>Ένα PDF 20–25 σελίδων στα αγγλικά, με την ίδια μέθοδο που ακολουθούμε στις εκτιμήσεις κινδύνου: κύριες εκτιμήσεις, παράγοντες, πίνακας κινδύνων, σενάρια και δείκτες. Βασίζεται σε ανοιχτές πηγές, με έμφαση στην Ευρώπη, την Ανατολική Μεσόγειο και την Ελλάδα.</p><h2>Κεφάλαια</h2><ul class="chlist"><li><span><span class="n">1</span><a href="red-sea-fragile-return-shipping-risk-2027.html">Ερυθρά Θάλασσα: μια εύθραυστη επιστροφή</a></span><span class="st">Διαβάστε τώρα</span></li><li><span><span class="n">2</span><a href="hormuz-strait-closed-risk-outlook-2027.html">Ορμούζ: ένα στενό που δεν ανοίγει</a></span><span class="st">Διαβάστε τώρα</span></li><li><span><span class="n">3</span><a href="subsea-cables-seabed-war-baltic-crete-2027.html">Ο πόλεμος στον βυθό: υποθαλάσσια καλώδια</a></span><span class="st">Διαβάστε τώρα</span></li><li><span><span class="n">4</span>GPS jamming και κυβερνοεπιθέσεις στη θάλασσα</span><span class="st">Σύντομα</span></li><li><span><span class="n">5</span>Η Ελλάδα ως στρατηγικός κόμβος logistics</span><span class="st">Σύντομα</span></li><li><span><span class="n">6</span>Ευρωπαϊκή άμυνα 2030: φιλοδοξία και δυνατότητες</span><span class="st">Σύντομα</span></li></ul><div class="obox"><h2 style="margin-top:0">Λάβετε την έκθεση μόλις κυκλοφορήσει</h2><p>Αφήστε το email σας και θα σας στείλουμε το PDF την ημέρα της κυκλοφορίας. Ένα email, χωρίς spam· μπορείτε να ζητήσετε διαγραφή οποτεδήποτε.</p>
+<form name="outlook-2027" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/strategic-risk-outlook-2027.html?subscribed=1">
+<input type="hidden" name="form-name" value="outlook-2027"><input type="hidden" name="lang" value="el">
+<p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+<label>Email</label><input type="email" name="email" required>
+<label>Όνομα (προαιρετικά)</label><input type="text" name="name">
+<label>Οργανισμός (προαιρετικά)</label><input type="text" name="organisation">
+<button type="submit">Ειδοποιήστε με</button>
+<p class="pv">Χρησιμοποιούμε το email σας μόνο για να σας στείλουμε αυτή την έκθεση και, αν το επιθυμείτε, μελλοντικές εκθέσεις του Frontline Brief.</p></form><p class="okmsg">Ευχαριστούμε — θα σας στείλουμε την έκθεση μόλις κυκλοφορήσει.</p></div></div>
+<div id="lang-fr" class="lang-section" lang="fr"><h2>Ce que couvre le rapport</h2><p>Un PDF de 20 à 25 pages en anglais, selon la méthode de nos évaluations de risques : évaluations clés, moteurs, matrice des risques, scénarios et indicateurs. Fondé sur des sources ouvertes, centré sur l'Europe, la Méditerranée orientale et la Grèce.</p><h2>Chapitres</h2><ul class="chlist"><li><span><span class="n">1</span><a href="red-sea-fragile-return-shipping-risk-2027.html">La mer Rouge : un retour fragile</a></span><span class="st">Lire maintenant</span></li><li><span><span class="n">2</span><a href="hormuz-strait-closed-risk-outlook-2027.html">Ormuz : un détroit qui ne rouvre pas</a></span><span class="st">Lire maintenant</span></li><li><span><span class="n">3</span><a href="subsea-cables-seabed-war-baltic-crete-2027.html">La guerre des fonds marins : les câbles sous-marins</a></span><span class="st">Lire maintenant</span></li><li><span><span class="n">4</span>Brouillage GPS et cyberattaques en mer</span><span class="st">Bientôt</span></li><li><span><span class="n">5</span>La Grèce, plateforme logistique stratégique</span><span class="st">Bientôt</span></li><li><span><span class="n">6</span>Défense européenne 2030 : ambitions et capacités</span><span class="st">Bientôt</span></li></ul><div class="obox"><h2 style="margin-top:0">Recevez le rapport dès sa parution</h2><p>Laissez votre e-mail et nous vous enverrons le PDF le jour de sa parution. Un seul e-mail, sans spam ; désinscription possible à tout moment.</p>
+<form name="outlook-2027" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/strategic-risk-outlook-2027.html?subscribed=1">
+<input type="hidden" name="form-name" value="outlook-2027"><input type="hidden" name="lang" value="fr">
+<p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+<label>E-mail</label><input type="email" name="email" required>
+<label>Nom (facultatif)</label><input type="text" name="name">
+<label>Organisation (facultatif)</label><input type="text" name="organisation">
+<button type="submit">Me prévenir</button>
+<p class="pv">Nous utilisons votre e-mail uniquement pour vous envoyer ce rapport et, si vous le souhaitez, les futurs rapports de Frontline Brief.</p></form><p class="okmsg">Merci — nous vous enverrons le rapport dès sa parution.</p></div></div>
+<div id="lang-da" class="lang-section" lang="da"><h2>Hvad rapporten dækker</h2><p>En PDF på 20–25 sider på engelsk med samme metode som vores risikovurderinger: hovedvurderinger, drivkræfter, risikomatrix, scenarier og indikatorer. Baseret på åbne kilder med fokus på Europa, det østlige Middelhav og Grækenland.</p><h2>Kapitler</h2><ul class="chlist"><li><span><span class="n">1</span><a href="red-sea-fragile-return-shipping-risk-2027.html">Det Røde Hav: en skrøbelig tilbagevenden</a></span><span class="st">Læs nu</span></li><li><span><span class="n">2</span><a href="hormuz-strait-closed-risk-outlook-2027.html">Hormuz: et stræde, der ikke genåbner</a></span><span class="st">Læs nu</span></li><li><span><span class="n">3</span><a href="subsea-cables-seabed-war-baltic-crete-2027.html">Krigen på havbunden: søkabler</a></span><span class="st">Læs nu</span></li><li><span><span class="n">4</span>GPS-jamming og cyberangreb til søs</span><span class="st">Kommer snart</span></li><li><span><span class="n">5</span>Grækenland som strategisk logistikknudepunkt</span><span class="st">Kommer snart</span></li><li><span><span class="n">6</span>Europæisk forsvar 2030: ambition og formåen</span><span class="st">Kommer snart</span></li></ul><div class="obox"><h2 style="margin-top:0">Få rapporten, når den udkommer</h2><p>Skriv din e-mail, så sender vi dig PDF'en på udgivelsesdagen. Én e-mail, ingen spam; du kan til enhver tid bede om at blive slettet.</p>
+<form name="outlook-2027" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/strategic-risk-outlook-2027.html?subscribed=1">
+<input type="hidden" name="form-name" value="outlook-2027"><input type="hidden" name="lang" value="da">
+<p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+<label>E-mail</label><input type="email" name="email" required>
+<label>Navn (valgfrit)</label><input type="text" name="name">
+<label>Organisation (valgfrit)</label><input type="text" name="organisation">
+<button type="submit">Giv mig besked</button>
+<p class="pv">Vi bruger kun din e-mail til at sende dig denne rapport og, hvis du ønsker det, fremtidige rapporter fra Frontline Brief.</p></form><p class="okmsg">Tak – vi sender dig rapporten, når den udkommer.</p></div></div>
+<div id="lang-sv" class="lang-section" lang="sv"><h2>Vad rapporten omfattar</h2><p>En pdf på 20–25 sidor på engelska, med samma metod som i våra riskbedömningar: huvudbedömningar, drivkrafter, riskmatris, scenarier och indikatorer. Bygger på öppna källor, med fokus på Europa, östra Medelhavet och Grekland.</p><h2>Kapitel</h2><ul class="chlist"><li><span><span class="n">1</span><a href="red-sea-fragile-return-shipping-risk-2027.html">Röda havet: en bräcklig återkomst</a></span><span class="st">Läs nu</span></li><li><span><span class="n">2</span><a href="hormuz-strait-closed-risk-outlook-2027.html">Hormuz: ett sund som inte öppnar</a></span><span class="st">Läs nu</span></li><li><span><span class="n">3</span><a href="subsea-cables-seabed-war-baltic-crete-2027.html">Kriget på havsbotten: undervattenskablar</a></span><span class="st">Läs nu</span></li><li><span><span class="n">4</span>GPS-störningar och cyberattacker till sjöss</span><span class="st">Kommer snart</span></li><li><span><span class="n">5</span>Grekland som strategiskt logistiknav</span><span class="st">Kommer snart</span></li><li><span><span class="n">6</span>Europeiskt försvar 2030: ambition och förmåga</span><span class="st">Kommer snart</span></li></ul><div class="obox"><h2 style="margin-top:0">Få rapporten när den publiceras</h2><p>Lämna din e-post så skickar vi pdf:en på utgivningsdagen. Ett mejl, ingen spam; du kan när som helst be om att bli borttagen.</p>
+<form name="outlook-2027" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/strategic-risk-outlook-2027.html?subscribed=1">
+<input type="hidden" name="form-name" value="outlook-2027"><input type="hidden" name="lang" value="sv">
+<p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+<label>E-post</label><input type="email" name="email" required>
+<label>Namn (valfritt)</label><input type="text" name="name">
+<label>Organisation (valfritt)</label><input type="text" name="organisation">
+<button type="submit">Meddela mig</button>
+<p class="pv">Vi använder din e-post endast för att skicka denna rapport och, om du vill, framtida rapporter från Frontline Brief.</p></form><p class="okmsg">Tack – vi skickar rapporten till dig när den publiceras.</p></div></div>
+</div>
+<footer>
+  <div><div class="foot-brand">Frontline Brief</div><div class="foot-txt">© 2026 · Independent analysis · frontlinebrief.org</div></div>
+  <div style="font-size:11px;color:var(--muted)"><a href="about.html" style="color:inherit">About · Contact</a></div>
+</footer>
+<script>
+const LANGS=["en", "el", "fr", "da", "sv"];const HDR={"en": {"kick": "Coming January 2027", "title": "Strategic Risk Outlook 2027", "lead": "Maritime, energy and European security: Frontline Brief's first annual risk report. Six chapters, one risk matrix, ten key judgements for 2027.", "back": "Back to All Articles"}, "el": {"kick": "Έρχεται τον Ιανουάριο του 2027", "title": "Strategic Risk Outlook 2027", "lead": "Ναυτιλία, ενέργεια και ευρωπαϊκή ασφάλεια: η πρώτη ετήσια έκθεση κινδύνου του Frontline Brief. Έξι κεφάλαια, ένας πίνακας κινδύνων, δέκα κύριες εκτιμήσεις για το 2027.", "back": "Πίσω στα Άρθρα"}, "fr": {"kick": "Parution en janvier 2027", "title": "Strategic Risk Outlook 2027", "lead": "Transport maritime, énergie et sécurité européenne : le premier rapport annuel sur les risques de Frontline Brief. Six chapitres, une matrice des risques, dix évaluations clés pour 2027.", "back": "Retour aux articles"}, "da": {"kick": "Udkommer i januar 2027", "title": "Strategic Risk Outlook 2027", "lead": "Skibsfart, energi og europæisk sikkerhed: Frontline Briefs første årlige risikorapport. Seks kapitler, én risikomatrix, ti hovedvurderinger for 2027.", "back": "Tilbage til artikler"}, "sv": {"kick": "Kommer i januari 2027", "title": "Strategic Risk Outlook 2027", "lead": "Sjöfart, energi och europeisk säkerhet: Frontline Briefs första årliga riskrapport. Sex kapitel, en riskmatris, tio huvudbedömningar för 2027.", "back": "Tillbaka till artiklar"}};
+function setLang(lang,btn){document.querySelectorAll('.lang-section').forEach(s=>s.classList.remove('active'));document.querySelectorAll('.lt').forEach(b=>b.classList.remove('active'));document.getElementById('lang-'+lang).classList.add('active');if(btn)btn.classList.add('active');const h=HDR[lang];['kick','title','lead','back'].forEach(k=>{document.getElementById('h-'+k).textContent=h[k];});document.documentElement.lang=lang;try{localStorage.setItem('preferred-lang',lang);}catch(e){}}
+window.addEventListener('load',function(){let s=null;try{s=localStorage.getItem('preferred-lang');}catch(e){}if(s&&LANGS.includes(s)&&s!=='en'){setLang(s,document.querySelectorAll('.lt')[LANGS.indexOf(s)]);}
+if(location.search.indexOf('subscribed=1')>-1){document.querySelectorAll('.obox form').forEach(f=>f.style.display='none');document.querySelectorAll('.okmsg').forEach(m=>m.style.display='block');}});
+</script>
+<div class="fb-follow" aria-label="Follow Frontline Brief">
+<style id="fb-brand">.lmain,.lsub{white-space:nowrap}@media(max-width:768px){.lsub{display:none}}</style>
+<style>.fb-follow{position:fixed;left:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:900}
+.fb-follow a{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(13,27,42,.88);border:1px solid rgba(229,38,43,.55);color:#fff;font-size:19px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:background .2s,transform .2s}
+.fb-follow a:hover{background:#E5262B;transform:scale(1.08)}
+@media(max-width:1100px){.fb-follow{display:none}}</style>
+<a href="https://instagram.com/front_line_brief" target="_blank" rel="noopener" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
+<a href="https://www.tiktok.com/@front_line_brief" target="_blank" rel="noopener" title="TikTok"><i class="ti ti-brand-tiktok"></i></a>
+<a href="https://x.com/Front_LineBrief" target="_blank" rel="noopener" title="X"><i class="ti ti-brand-x"></i></a>
+<a href="https://www.linkedin.com/company/130864114/" target="_blank" rel="noopener" title="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+</div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b5dc2ef468f04958957748a9eec060e4"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
