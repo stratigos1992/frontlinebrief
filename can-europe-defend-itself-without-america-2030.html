@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Can Europe Defend Itself Without America? Ambition vs Capability to 2030 — Frontline Brief</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://frontlinebrief.org/can-europe-defend-itself-without-america-2030.html">
 <style>
-:root{--navy:#0D1B2A;--steel:#1E3A5F;--cold:#F0F4F8;--amber:#E8A020;--muted:#8A9BB0;--border:rgba(138,155,176,0.2);--teal:#4FD1C5;--purple:#9F7AEA;}
+:root{--navy:#fff;--steel:#e9edf2;--cold:#131b25;--amber:#85600f;--muted:#566271;--border:#d9dee4;--teal:#0f6e66;--purple:#5b3fb0;}
 *{box-sizing:border-box;margin:0;padding:0;}
 body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--cold);line-height:1.7;}
 nav{display:flex;align-items:center;justify-content:space-between;padding:16px 48px;border-bottom:.5px solid var(--border);position:sticky;top:0;z-index:100;background:var(--navy);}
@@ -30,7 +30,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 4
 @keyframes rp{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.4)}}
 .ldot{width:6px;height:6px;background:var(--amber);border-radius:50%;z-index:1;}
 .ltext{display:flex;flex-direction:column;line-height:1;}
-.lmain{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;letter-spacing:.08em;color:var(--cold);text-transform:uppercase;}
+.lmain{font-family:'Source Serif 4',serif;font-size:16px;font-weight:700;letter-spacing:.08em;color:var(--cold);text-transform:uppercase;}
 .lsub{font-size:8px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;margin-top:3px;}
 .nav-back{font-size:12px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:6px;}
 .nav-back:hover{color:var(--cold);}
@@ -40,7 +40,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 4
 .meta-tag{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(232,160,32,.12);color:var(--amber);border:.5px solid rgba(232,160,32,.3);}
 .meta-sub{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(79,209,197,.1);color:var(--teal);border:.5px solid rgba(79,209,197,.3);}
 .meta-date,.meta-read{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;}
-.article-title{font-family:'Playfair Display',serif;font-size:44px;font-weight:700;line-height:1.1;margin-bottom:16px;}
+.article-title{font-family:'Source Serif 4',serif;font-size:44px;font-weight:700;line-height:1.1;margin-bottom:16px;}
 .article-title em{font-style:italic;color:var(--amber);}
 .article-subtitle{font-size:18px;font-weight:300;color:var(--muted);line-height:1.7;max-width:640px;margin-bottom:32px;}
 .article-byline{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:.5px solid var(--border);border-bottom:.5px solid var(--border);}
@@ -56,13 +56,13 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 4
 .carousel-nav{display:flex;justify-content:center;gap:8px;margin-top:14px;}
 .cdot{width:8px;height:8px;border-radius:50%;background:var(--border);border:none;cursor:pointer;transition:background .2s;}
 .cdot.active{background:var(--amber);}
-.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(13,27,42,.55);border:.5px solid var(--border);color:var(--cold);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;}
+.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);border:.5px solid var(--border);color:var(--cold);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;}
 .carousel-arrow.prev{left:10px;}
 .carousel-arrow.next{right:10px;}
 .specs-grid{max-width:860px;margin:0 auto;padding:0 48px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
-.spec-card{background:rgba(30,58,95,.35);border-radius:10px;padding:20px;border:.5px solid rgba(138,155,176,.12);text-align:center;}
+.spec-card{background:#eef1f4;border-radius:10px;padding:20px;border:.5px solid rgba(138,155,176,.12);text-align:center;}
 .spec-label{font-size:10px;color:var(--amber);letter-spacing:.14em;font-weight:600;text-transform:uppercase;margin-bottom:8px;}
-.spec-val{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--cold);line-height:1.1;}
+.spec-val{font-family:'Source Serif 4',serif;font-size:22px;font-weight:700;color:var(--cold);line-height:1.1;}
 .spec-note{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.4;}
 .article-body{max-width:680px;margin:0 auto;padding:0 48px 64px;}
 .lang-toggle{display:flex;gap:4px;margin-bottom:40px;}
@@ -70,33 +70,26 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:16px 4
 .lt.active{background:var(--amber);color:var(--navy);border-color:var(--amber);}
 .lang-section{display:none;}
 .lang-section.active{display:block;}
-h2{font-family:'Playfair Display',serif;font-size:26px;font-weight:600;color:var(--cold);margin:40px 0 16px;}
-p{font-size:16px;color:rgba(240,244,248,.85);margin-bottom:20px;line-height:1.85;}
+h2{font-family:'Source Serif 4',serif;font-size:26px;font-weight:600;color:var(--cold);margin:40px 0 16px;}
+p{font-size:16px;color:#26303b;margin-bottom:20px;line-height:1.85;}
 ul.policy-list{list-style:none;padding:0;margin:0 0 20px 0;}
-ul.policy-list li{font-size:16px;color:rgba(240,244,248,.85);line-height:1.85;margin-bottom:14px;padding-left:24px;position:relative;}
+ul.policy-list li{font-size:16px;color:#26303b;line-height:1.85;margin-bottom:14px;padding-left:24px;position:relative;}
 ul.policy-list li::before{content:'—';position:absolute;left:0;color:var(--amber);font-weight:700;}
 ul.policy-list li strong{color:var(--cold);font-weight:600;}
 .pull-quote{border-left:3px solid var(--amber);padding:16px 24px;margin:32px 0;background:rgba(232,160,32,.06);border-radius:0 8px 8px 0;}
-.pull-quote p{font-family:'Playfair Display',serif;font-size:20px;font-style:italic;color:var(--cold);margin:0;line-height:1.5;}
+.pull-quote p{font-family:'Source Serif 4',serif;font-size:20px;font-style:italic;color:var(--cold);margin:0;line-height:1.5;}
 .sources{max-width:680px;margin:0 auto;padding:32px 48px 48px;border-top:.5px solid var(--border);}
 .sources-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
 .sources p{font-size:12px;color:var(--muted);margin-bottom:6px;}
 footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
-.foot-brand{font-family:'Playfair Display',serif;font-size:13px;font-weight:600;}
+.foot-brand{font-family:'Source Serif 4',serif;font-size:13px;font-weight:600;}
 .foot-txt{font-size:10px;color:var(--muted);}
 @media(max-width:768px){nav{padding:14px 20px;}.hero,.specs-grid,.article-body,.sources,.carousel,.hero-img{padding-left:20px;padding-right:20px;}.article-title{font-size:30px;}.specs-grid{grid-template-columns:1fr;}footer{padding:20px;}}
 </style>
-<body>
-<nav>
-  <a class="logo" href="index.html">
-    <img class="logo-mark" src="assets/logo-fb-light.png" alt="Frontline Brief" width="51" height="34" style="display:block;height:34px;width:auto;flex-shrink:0"><span class="logo-sep" style="width:2px;height:30px;background:#A8242A;display:block;flex-shrink:0"></span>
-    <div class="ltext"><span class="lmain">Frontline Brief</span><span class="lsub">Geopolitics · Security · Strategic Risk</span></div>
-  </a>
-  <a class="nav-back" href="index.html"><i class="ti ti-arrow-left"></i> <span id="h-back">Back to All Articles</span></a>
-</nav>
-<div class="hero-img"><img src="assets/europe-defence-2030-hero.jpg" alt="AI illustration of a European fighter jet refuelling from a tanker aircraft&#x27;s wing pod at dusk over a coastline"></div>
-<p id="h-cap" style="max-width:860px;margin:8px auto 0;padding:0 24px;font-size:11px;color:var(--muted);font-style:italic">AI-generated illustration.</p>
-<section class="hero">
+<link rel="stylesheet" href="assets/fb.css">
+<body class="pg" data-cat="defence-policy">
+<header id="fbh"><div class="xw bar"><a class="brand" href="index.html"><img src="assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div><a class="ic" href="archive.html" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg></a><button class="ic" id="mb" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div><nav class="nav"><div class="xw"><ul><li><a href="archive.html#strategic-affairs">Geopolitics</a></li><li><a href="archive.html#defence-policy">Defence</a></li><li><a href="archive.html#eastern-mediterranean">Eastern Mediterranean</a></li><li><a href="archive.html#geo-economics">Energy &amp; shipping</a></li><li><a href="archive.html#cybersecurity">Cyber &amp; infrastructure</a></li><li><a href="archive.html#monitor">Strategic Monitor</a></li></ul><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div></div></nav></header><span id="h-back" hidden></span>
+<div class="fb-top"><section class="hero">
   <div class="article-meta">
     <span class="meta-tag" id="h-cat">Defence Policy</span>
     <span class="meta-sub" id="h-sub">European defence · NATO · Capability gaps</span>
@@ -109,7 +102,7 @@ footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justif
     <div class="byline-avatar">NC</div>
     <div><div class="byline-name" id="h-byname">Nikolaos Chouridis</div><div class="byline-role" id="h-byrole">Frontline Brief · Athens</div></div>
   </div>
-</section>
+</section><div class="fb-fig"><div class="hero-img"><img src="assets/europe-defence-2030-hero.jpg" alt="AI illustration of a European fighter jet refuelling from a tanker aircraft&#x27;s wing pod at dusk over a coastline"></div><p class="fb-cap" id="h-cap">AI-generated illustration.</p></div></div>
 
 <div class="carousel">
   <div class="carousel-wrap">
@@ -223,11 +216,7 @@ footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justif
   <p>ELIAMEP — European strategic autonomy and strategic enablers (2026)</p>
   <p>Élysée — Speech on France&#x27;s nuclear deterrence, Île Longue (2 March 2026); French Senate report on forward deterrence (2026)</p>
 </div>
-<footer>
-  <div><div class="foot-brand">Frontline Brief</div><div class="foot-txt">© 2026–2027 · Independent analysis · frontlinebrief.org</div></div>
-  <div style="font-size:11px;color:var(--muted)">Athens · Brussels · Copenhagen · Nicosia · Malmö</div>
-<a href="about.html" style="font-size:11px;color:inherit;opacity:.8;text-decoration:none;margin-left:16px">About · Contact</a>
-</footer>
+<section class="xw" id="fb-next"></section><footer id="fbf"><div class="xw"><b>Frontline Brief</b><a href="archive.html">All articles</a><a href="about.html">About</a><a href="standards.html">Editorial standards</a><a href="strategic-monitor.html">Strategic Monitor</a><a href="strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. Independent analysis by Nikolaos Chouridis. No government affiliation.</small></div></footer>
 <script>
 const LANGS=["en", "el", "fr", "da", "sv"];
 const HDR={"en": {"cat": "Defence Policy", "sub": "European defence · NATO · Capability gaps", "date": "3 December 2026", "read": "9 min read", "title": "Can Europe defend itself <em>without America?</em>", "subtitle": "Europe is spending more on defence than at any time since the Cold War. The real constraint is now time: intelligence, air defence and refuelling gaps that will not close before the 2030s. A strategic risk assessment.", "back": "Back to All Articles", "byname": "Nikolaos Chouridis", "byrole": "Frontline Brief · Athens", "sources": "Sources", "specs": "  <div class=\"spec-card\"><div class=\"spec-label\">Core defence spending 2026</div><div class=\"spec-val\">2.53%</div><div class=\"spec-note\">of GDP, European allies and Canada (2021: 1.62%)</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Total incl. related security</div><div class=\"spec-val\">3.93%</div><div class=\"spec-note\">of GDP in 2026, ~$634bn</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Allies above 3.5% in 2026</div><div class=\"spec-val\">5</div><div class=\"spec-note\">Poland, Lithuania, Latvia, Estonia, Greece</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">SAFE defence loans</div><div class=\"spec-val\">€150bn</div><div class=\"spec-note\">plans approved for 18 EU states</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Military satellites</div><div class=\"spec-val\">246 vs 49</div><div class=\"spec-note\">United States vs European NATO</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Cost to replace US capabilities</div><div class=\"spec-val\">~$1tn</div><div class=\"spec-note\">above existing plans (IISS)</div></div>", "cap": "AI-generated illustration."}, "el": {"cat": "Αμυντική Πολιτική", "sub": "Ευρωπαϊκή άμυνα · ΝΑΤΟ · Κενά δυνατοτήτων", "date": "3 Δεκεμβρίου 2026", "read": "9 λεπτά", "title": "Μπορεί η Ευρώπη να αμυνθεί <em>χωρίς την Αμερική;</em>", "subtitle": "Η Ευρώπη ξοδεύει για την άμυνα περισσότερα από οποτεδήποτε μετά τον Ψυχρό Πόλεμο. Το πραγματικό όριο είναι πλέον ο χρόνος: κενά σε επιτήρηση, αεράμυνα και ανεφοδιασμό που δεν θα κλείσουν πριν από τη δεκαετία του 2030. Εκτίμηση στρατηγικού κινδύνου.", "back": "Πίσω στα Άρθρα", "byname": "Νικόλαος Χουρίδης", "byrole": "Frontline Brief · Αθήνα", "sources": "Πηγές", "specs": "  <div class=\"spec-card\"><div class=\"spec-label\">Βασικές αμυντικές δαπάνες 2026</div><div class=\"spec-val\">2,53%</div><div class=\"spec-note\">του ΑΕΠ, Ευρωπαίοι σύμμαχοι και Καναδάς (2021: 1,62%)</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Σύνολο με συναφείς δαπάνες</div><div class=\"spec-val\">3,93%</div><div class=\"spec-note\">του ΑΕΠ το 2026, ~634 δισ. $</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Σύμμαχοι πάνω από 3,5% το 2026</div><div class=\"spec-val\">5</div><div class=\"spec-note\">Πολωνία, Λιθουανία, Λετονία, Εσθονία, Ελλάδα</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Αμυντικά δάνεια SAFE</div><div class=\"spec-val\">150 δισ. €</div><div class=\"spec-note\">εγκρίθηκαν σχέδια 18 κρατών της ΕΕ</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Στρατιωτικοί δορυφόροι</div><div class=\"spec-val\">246 έναντι 49</div><div class=\"spec-note\">ΗΠΑ έναντι ευρωπαϊκού ΝΑΤΟ</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Κόστος αντικατάστασης ΗΠΑ</div><div class=\"spec-val\">~1 τρισ. $</div><div class=\"spec-note\">πέραν των υφιστάμενων σχεδίων (IISS)</div></div>", "cap": "Εικονογράφηση με τεχνητή νοημοσύνη."}, "fr": {"cat": "Politique de défense", "sub": "Défense européenne · OTAN · Lacunes capacitaires", "date": "3 décembre 2026", "read": "9 min de lecture", "title": "L'Europe peut-elle se défendre <em>sans l'Amérique ?</em>", "subtitle": "L'Europe dépense plus pour sa défense qu'à aucun moment depuis la guerre froide. La vraie contrainte est désormais le temps : des lacunes en renseignement, défense aérienne et ravitaillement qui ne se combleront pas avant les années 2030. Une évaluation des risques stratégiques.", "back": "Retour aux articles", "byname": "Nikolaos Chouridis", "byrole": "Frontline Brief · Athènes", "sources": "Sources", "specs": "  <div class=\"spec-card\"><div class=\"spec-label\">Dépenses de défense de base 2026</div><div class=\"spec-val\">2,53 %</div><div class=\"spec-note\">du PIB, alliés européens et Canada (2021 : 1,62 %)</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Total avec sécurité connexe</div><div class=\"spec-val\">3,93 %</div><div class=\"spec-note\">du PIB en 2026, ~634 Md$</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Alliés au-dessus de 3,5 % en 2026</div><div class=\"spec-val\">5</div><div class=\"spec-note\">Pologne, Lituanie, Lettonie, Estonie, Grèce</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Prêts de défense SAFE</div><div class=\"spec-val\">150 Md€</div><div class=\"spec-note\">plans approuvés pour 18 États de l'UE</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Satellites militaires</div><div class=\"spec-val\">246 contre 49</div><div class=\"spec-note\">États-Unis contre OTAN européenne</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Coût du remplacement américain</div><div class=\"spec-val\">~1 000 Md$</div><div class=\"spec-note\">au-delà des plans existants (IISS)</div></div>", "cap": "Illustration générée par IA."}, "da": {"cat": "Forsvarspolitik", "sub": "Europæisk forsvar · NATO · Kapacitetshuller", "date": "3. december 2026", "read": "9 min. læsning", "title": "Kan Europa forsvare sig <em>uden Amerika?</em>", "subtitle": "Europa bruger flere penge på forsvar end på noget tidspunkt siden Den Kolde Krig. Den reelle begrænsning er nu tid: huller i efterretning, luftforsvar og lufttankning, der ikke lukkes før 2030'erne. En strategisk risikovurdering.", "back": "Tilbage til artikler", "byname": "Nikolaos Chouridis", "byrole": "Frontline Brief · Athen", "sources": "Kilder", "specs": "  <div class=\"spec-card\"><div class=\"spec-label\">Kerneforsvarsudgifter 2026</div><div class=\"spec-val\">2,53 %</div><div class=\"spec-note\">af BNP, europæiske allierede og Canada (2021: 1,62 %)</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">I alt inkl. relateret sikkerhed</div><div class=\"spec-val\">3,93 %</div><div class=\"spec-note\">af BNP i 2026, ~634 mia. $</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Allierede over 3,5 % i 2026</div><div class=\"spec-val\">5</div><div class=\"spec-note\">Polen, Litauen, Letland, Estland, Grækenland</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">SAFE-forsvarslån</div><div class=\"spec-val\">150 mia. €</div><div class=\"spec-note\">planer godkendt for 18 EU-lande</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Militære satellitter</div><div class=\"spec-val\">246 mod 49</div><div class=\"spec-note\">USA mod europæisk NATO</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Pris for at erstatte USA</div><div class=\"spec-val\">~1 bio. $</div><div class=\"spec-note\">ud over eksisterende planer (IISS)</div></div>", "cap": "AI-genereret illustration."}, "sv": {"cat": "Försvarspolitik", "sub": "Europeiskt försvar · Nato · Förmågeluckor", "date": "3 december 2026", "read": "9 min läsning", "title": "Kan Europa försvara sig <em>utan Amerika?</em>", "subtitle": "Europa lägger mer pengar på försvar än någon gång sedan kalla kriget. Den verkliga begränsningen är nu tiden: luckor i underrättelse, luftförsvar och lufttankning som inte sluts före 2030-talet. En strategisk riskbedömning.", "back": "Tillbaka till artiklar", "byname": "Nikolaos Chouridis", "byrole": "Frontline Brief · Aten", "sources": "Källor", "specs": "  <div class=\"spec-card\"><div class=\"spec-label\">Kärnförsvarsutgifter 2026</div><div class=\"spec-val\">2,53 %</div><div class=\"spec-note\">av BNP, europeiska allierade och Kanada (2021: 1,62 %)</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Totalt inkl. relaterad säkerhet</div><div class=\"spec-val\">3,93 %</div><div class=\"spec-note\">av BNP 2026, ~634 mdr $</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Allierade över 3,5 % 2026</div><div class=\"spec-val\">5</div><div class=\"spec-note\">Polen, Litauen, Lettland, Estland, Grekland</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">SAFE-försvarslån</div><div class=\"spec-val\">150 mdr €</div><div class=\"spec-note\">planer godkända för 18 EU-länder</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Militära satelliter</div><div class=\"spec-val\">246 mot 49</div><div class=\"spec-note\">USA mot europeiska Nato</div></div>\n  <div class=\"spec-card\"><div class=\"spec-label\">Kostnad att ersätta USA</div><div class=\"spec-val\">~1 bn $</div><div class=\"spec-note\">utöver befintliga planer (IISS)</div></div>", "cap": "AI-genererad illustration."}};
@@ -250,17 +239,7 @@ function cgo(i){cIndex=i;document.getElementById('ctrack').style.transform='tran
 function cmove(dir){cIndex=(cIndex+dir+5)%5;cgo(cIndex);}
 window.addEventListener('load',function(){let s=null;try{s=localStorage.getItem('preferred-lang');}catch(e){}if(s&&LANGS.includes(s)&&s!=='en'){setLang(s,document.querySelectorAll('.lt')[LANGS.indexOf(s)]);}});
 </script>
-<div class="fb-follow" aria-label="Follow Frontline Brief">
-<style id="fb-brand">.lmain,.lsub{white-space:nowrap}@media(max-width:768px){.lsub{display:none}}</style>
-<style>.fb-follow{position:fixed;left:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:900}
-.fb-follow a{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(13,27,42,.88);border:1px solid rgba(229,38,43,.55);color:#fff;font-size:19px;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.25);transition:background .2s,transform .2s}
-.fb-follow a:hover{background:#E5262B;transform:scale(1.08)}
-@media(max-width:1100px){.fb-follow{display:none}}</style>
-<a href="https://instagram.com/front_line_brief" target="_blank" rel="noopener" title="Instagram"><i class="ti ti-brand-instagram"></i></a>
-<a href="https://www.tiktok.com/@front_line_brief" target="_blank" rel="noopener" title="TikTok"><i class="ti ti-brand-tiktok"></i></a>
-<a href="https://x.com/Front_LineBrief" target="_blank" rel="noopener" title="X"><i class="ti ti-brand-x"></i></a>
-<a href="https://www.linkedin.com/company/130864114/" target="_blank" rel="noopener" title="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
-</div>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b5dc2ef468f04958957748a9eec060e4"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/home.js"></script><script src="assets/fb.js"></script>
 </body>
 </html>

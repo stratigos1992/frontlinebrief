@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All articles — Frontline Brief</title>
+<meta name="description" content="Search every Frontline Brief article by title, topic or format: geopolitics, defence, Eastern Mediterranean, energy and shipping, cyber security."><link rel="canonical" href="https://frontlinebrief.org/archive.html">
+<meta property="og:title" content="All articles — Frontline Brief"><meta property="og:description" content="Search every Frontline Brief article by title, topic or format: geopolitics, defence, Eastern Mediterranean, energy and shipping, cyber security."><meta property="og:image" content="https://frontlinebrief.org/assets/og-default.jpg"><meta property="og:url" content="https://frontlinebrief.org/archive.html"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap"><link rel="stylesheet" href="assets/fb.css?v=__V__">
+</head><body><header id="fbh"></header><main class="xw ar"><h1></h1><input id="q" type="search"><div class="f"></div><p class="xd" id="n" aria-live="polite"></p><div id="r"></div><button id="mo"></button></main><footer id="fbf"></footer>
+<script src="assets/articles.js?v=__V__"></script><script src="assets/fb.js?v=__V__"></script><script>
+{
+const F=['',...CA,'monitor','guides'];let c='',m=20;const pick=()=>{const h=location.hash.slice(1);c=F.includes(h)?h:'';m=20};
+const nr=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ς/g,'σ');
+function list(){const u=U[lang],q=nr($('#q').value.trim()).split(/\s+/).filter(Boolean);
+const r=ALL.filter(a=>(!c||(c==='monitor'?a.k==='MONITOR':c==='guides'?a.k==='EXPLAINER':a.c===c))&&(!q.length||(t=>q.every(w=>t.includes(w)))(nr([a.t[lang],a.x[lang],a.t.en].join(' ')))));
+$('#n').textContent=r.length?r.length+' '+u.n:u.none;$('#r').innerHTML=r.slice(0,m).map(a=>`<a href="${href(a)}"><span class="s">${kind(a)}<span class="xd">${tx(a,'d')}</span></span><div><h3>${tx(a,'t')}</h3><p>${short(tx(a,'x'))}</p></div></a>`).join('');$('#mo').hidden=r.length<=m}
+window.draw=()=>{const u=U[lang];$('.ar h1').textContent=u.arc;$('#q').placeholder=u.find;$('#q').setAttribute('aria-label',u.find);$('#mo').textContent=u.show;
+$('.f').innerHTML=[u.all,...u.nav,u.mon,u.gui].map((t,i)=>`<button data-c="${F[i]}" aria-pressed="${F[i]===c}">${t}</button>`).join('');document.querySelectorAll('.f button').forEach(b=>b.onclick=()=>{c=b.dataset.c;m=20;draw()});list()};
+$('#q').oninput=()=>{m=20;list()};$('#mo').onclick=()=>{m+=20;list()};addEventListener('hashchange',()=>{pick();draw();scrollTo(0,0)});pick();boot();
+}
+</script><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b5dc2ef468f04958957748a9eec060e4"}'></script></body></html>
