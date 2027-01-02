@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="el" data-pl="el" data-ls="en el fr da sv"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/"><title>Η κλιμάκωση Ιράν-ΗΠΑ φτάνει στο χειρότερο σημείο από την εκεχειρία του Απριλίου, και ξαφνικά μια διπλωματική ανατροπή — Frontline Brief</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+  <style>
+    :root { --navy:#fff; --steel:#e9edf2; --cold:#131b25; --amber:#85600f; --muted:#566271; --border:#d9dee4; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',sans-serif; background:var(--navy); color:var(--cold); line-height:1.7; }
+    nav { background:var(--navy); border-bottom:1px solid var(--border); padding:0 40px; display:flex; align-items:center; justify-content:space-between; height:64px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'Source Serif 4',serif; font-size:18px; font-weight:700; color:var(--cold); text-decoration:none; }
+    .nav-logo span { color:var(--amber); }
+    .back-link { color:var(--amber); text-decoration:none; font-size:13px; font-weight:500; display:flex; align-items:center; gap:6px; }
+
+    /* LANGUAGE SWITCHER */
+    .lang-bar { background:#eef1f4; border-bottom:1px solid var(--border); padding:12px 40px; display:flex; gap:8px; align-items:center; }
+    .lang-btn { background:transparent; border:1px solid var(--border); color:var(--muted); font-size:12px; font-weight:600; letter-spacing:1px; padding:5px 14px; border-radius:3px; cursor:pointer; transition:all .2s; text-transform:uppercase; }
+    .lang-btn:hover { border-color:var(--amber); color:var(--cold); }
+    .lang-btn.active { background:var(--amber); border-color:var(--amber); color:var(--navy); }
+
+    .article-hero { padding:60px 40px 50px; max-width:860px; margin:0 auto; }
+    .category-tag { display:inline-block; background:var(--amber); color:var(--navy); font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; padding:4px 12px; border-radius:2px; margin-bottom:20px; }
+    .article-title { font-family:'Source Serif 4',serif; font-size:36px; font-weight:700; line-height:1.25; margin-bottom:18px; }
+    .article-subtitle { font-size:17px; color:var(--muted); font-weight:300; line-height:1.6; margin-bottom:32px; }
+    .article-meta { display:flex; gap:24px; align-items:center; padding-top:24px; border-top:1px solid var(--border); flex-wrap:wrap; }
+    .meta-item { display:flex; align-items:center; gap:8px; color:var(--muted); font-size:13px; }
+    .meta-item i { color:var(--amber); }
+
+    .article-body { max-width:860px; margin:0 auto; padding:50px 40px 80px; }
+    .article-body h2 { font-family:'Source Serif 4',serif; font-size:24px; font-weight:600; color:var(--cold); margin:44px 0 16px; padding-bottom:10px; border-bottom:1px solid var(--border); }
+    .article-body p { font-size:16px; color:#26303b; line-height:1.85; margin-bottom:20px; }
+    .article-body strong { color:var(--cold); font-weight:600; }
+    .callout { background:#eef1f4; border-left:3px solid var(--amber); padding:20px 24px; margin:32px 0; border-radius:0 4px 4px 0; }
+    .callout p { margin:0; font-size:15px; color:var(--muted); font-style:italic; }
+    .data-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:32px 0; }
+    .data-card { background:#eef1f4; border:1px solid var(--border); border-radius:6px; padding:20px; text-align:center; }
+    .data-card .value { font-family:'Source Serif 4',serif; font-size:28px; font-weight:700; color:var(--amber); }
+    .data-card .label { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:1px; margin-top:6px; }
+    .tag-list { display:flex; flex-wrap:wrap; gap:8px; margin-top:40px; padding-top:32px; border-top:1px solid var(--border); }
+    .tag { background:#eef1f4; border:1px solid var(--border); color:var(--muted); font-size:12px; padding:4px 12px; border-radius:20px; }
+
+    .update-box { background:rgba(232,160,32,0.08); border:1px solid var(--amber); border-radius:6px; padding:20px 24px; margin-top:28px; }
+    .update-box .update-label { display:flex; align-items:center; gap:10px; color:var(--amber); font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; margin-bottom:10px; }
+    .update-box .update-dot { width:8px; height:8px; background:var(--amber); border-radius:50%; animation:updatepulse 1.6s ease-in-out infinite; }
+    @keyframes updatepulse { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.4;transform:scale(1.4);} }
+    .update-box p { margin:0; font-size:15px; color:#26303b; line-height:1.7; }
+
+    .lang-content { display:none; }
+    .lang-content.active { display:block; }
+
+    @media(max-width:768px) {
+      .article-hero,.article-body { padding:32px 20px; }
+      .article-title { font-size:26px; }
+      .data-grid { grid-template-columns:1fr; }
+      .lang-bar { padding:12px 20px; flex-wrap:wrap; }
+    }
+  </style>
+<link rel="canonical" href="https://frontlinebrief.org/el/iran_us_hormuz_2026.html"><meta property="og:locale" content="el_GR"><!--hl--><link rel="alternate" hreflang="en" href="https://frontlinebrief.org/iran_us_hormuz_2026.html"><link rel="alternate" hreflang="el" href="https://frontlinebrief.org/el/iran_us_hormuz_2026.html"><link rel="alternate" hreflang="fr" href="https://frontlinebrief.org/fr/iran_us_hormuz_2026.html"><link rel="alternate" hreflang="da" href="https://frontlinebrief.org/da/iran_us_hormuz_2026.html"><link rel="alternate" hreflang="sv" href="https://frontlinebrief.org/sv/iran_us_hormuz_2026.html"><link rel="alternate" hreflang="x-default" href="https://frontlinebrief.org/iran_us_hormuz_2026.html"><!--/hl-->
+<meta property="og:title" content="Η κλιμάκωση Ιράν-ΗΠΑ φτάνει στο χειρότερο σημείο από την εκεχειρία του Απριλίου, και ξαφνικά μια διπλωματική ανατροπή">
+<meta property="og:description" content="Το Στενό του Ορμούζ κηρύχθηκε σύντομα κλειστό μετά από πλήγματα της CENTCOM και ιρανικά αντίποινα σε τρεις χώρες, πριν Ουάσιγκτον και Τεχεράνη δώσουν το σήμα …">
+<meta property="og:image" content="https://frontlinebrief.org/assets/og-default.jpg">
+<meta property="og:url" content="https://frontlinebrief.org/el/iran_us_hormuz_2026.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/fb.css"></head>
+
+<body class="pg" data-cat="strategic-affairs">
+
+<header id="fbh"><div class="xw bar"><a class="brand" href="/el/"><img src="/assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="true" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div><a class="ic" href="/el/archive.html" aria-label="Αναζήτηση"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg></a><button class="ic" id="mb" aria-label="Μενού" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div><nav class="nav"><div class="xw"><ul><li><a href="/el/archive.html#strategic-affairs">Γεωπολιτική</a></li><li><a href="/el/archive.html#defence-policy">Άμυνα</a></li><li><a href="/el/archive.html#eastern-mediterranean">Ανατολική Μεσόγειος</a></li><li><a href="/el/archive.html#geo-economics">Ενέργεια και ναυτιλία</a></li><li><a href="/el/archive.html#cybersecurity">Κυβερνοασφάλεια και υποδομές</a></li><li><a href="/el/archive.html#monitor">Strategic Monitor</a></li></ul><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="true" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div></div></nav></header>
+
+<div class="lang-bar">
+  <span style="color:var(--muted);font-size:12px;margin-right:8px;">🌐</span>
+  
+  
+  
+  
+  
+</div>
+
+<!-- ========== ENGLISH ========== -->
+
+
+<!-- ========== GREEK ========== -->
+<div class="lang-content active" id="lang-el">
+<div class="article-hero">
+  <span class="category-tag">Στρατηγικές Υποθέσεις</span>
+  <h1 class="article-title">Η κλιμάκωση Ιράν-ΗΠΑ φτάνει στο χειρότερο σημείο από την εκεχειρία του Απριλίου, και ξαφνικά μια διπλωματική ανατροπή</h1>
+  <p class="article-subtitle">Το Στενό του Ορμούζ κηρύχθηκε σύντομα κλειστό μετά από πλήγματα της CENTCOM και ιρανικά αντίποινα σε τρεις χώρες, πριν Ουάσιγκτον και Τεχεράνη δώσουν το σήμα για ένα πλαίσιο 14 σημείων που θα μπορούσε να τερματίσει τη σύγκρουση μέσα σε λίγες ημέρες.</p>
+  <div class="article-meta">
+    <div class="meta-item"><i class="ti ti-calendar"></i> 11 Ιουνίου 2026</div>
+    <div class="meta-item"><i class="ti ti-map-pin"></i> Τεχεράνη · Ουάσιγκτον · Αμμάν</div>
+    <div class="meta-item"><i class="ti ti-tag"></i> Ιράν · ΗΠΑ · CENTCOM</div>
+  </div>
+  <div class="update-box">
+    <div class="update-label"><span class="update-dot"></span> Ενημέρωση · 13 Ιουνίου 2026</div>
+    <p>Η CENTCOM ανέφερε ότι κατέρριψε πολλά ιρανικά drones που είχαν στόχο εμπορικά πλοία στο Στενό του Ορμούζ, ενώ Τεχεράνη, Ουάσιγκτον και Ισλαμαμπάντ εξέφρασαν αυξανόμενη αισιοδοξία για το πλαίσιο 14 σημείων, με αμερικανικό αξιωματούχο να εκτιμά την πιθανότητα συμφωνίας στο 85%. Ο υπουργός Εξωτερικών του Ιράν δήλωσε ότι η συμφωνία «θα μπορούσε να συμβεί μέσα σε ημέρες», κατηγορώντας παράλληλα το Ισραήλ ότι επιχειρεί να εκτροχιάσει τις συνομιλίες. Η CENTCOM δήλωσε ότι η ναυσιπλοΐα στο Ορμούζ συνεχίζεται απρόσκοπτα.</p>
+  </div>
+</div>
+<div class="article-body">
+  <h2>Η κλιμάκωση σπάει την εκεχειρία του Απριλίου</h2>
+  <p>Η εύθραυστη εκεχειρία που ισχύει από τις 8 Απριλίου, η οποία επιτεύχθηκε με πακιστανική διαμεσολάβηση μετά την πιο έντονη φάση της αντιπαράθεσης Ιράν-ΗΠΑ, βρέθηκε αυτή την εβδομάδα κοντά στην κατάρρευση. Οι δύο πλευρές αντάλλαξαν τα πιο σφοδρά πλήγματα από την έναρξη της εκεχειρίας, πριν μια απότομη διπλωματική ανατροπή τραβήξει την περιοχή πίσω από το χείλος του γκρεμού.</p>
+  <p>Η άμεση αφορμή ήταν η κατάρριψη ενός αμερικανικού επιθετικού ελικοπτέρου Apache πάνω από το Στενό του Ορμούζ. Σε απάντηση, η Κεντρική Διοίκηση των ΗΠΑ (CENTCOM) εξαπέλυσε αυτό που περιέγραψε ως «πλήγματα αυτοάμυνας», μια επιχείρηση που σύμφωνα με ιρανικά και περιφερειακά μέσα έφερε την κωδική ονομασία Operation Epic Wrath. Τα πλήγματα είχαν στόχο συστήματα αεράμυνας, υποδομές επικοινωνιών και σημεία επιτήρησης σε όλο το Ιράν, μετά από ρητή προειδοποίηση του προέδρου Τραμπ ότι η αντίδραση θα ήταν «πολύ ισχυρή».</p>
+
+  <h2>Αντίποινα σε τρία μέτωπα</h2>
+  <p>Η απάντηση της Τεχεράνης εκτυλίχθηκε ταυτόχρονα σε πολλαπλά μέτωπα. Σύμφωνα με τους Φρουρούς της Επανάστασης (IRGC), το Ιράν εκτόξευσε δώδεκα βαλλιστικούς πυραύλους κατά αμερικανικών θέσεων στην Ιορδανία, με τουλάχιστον δύο να πλήττουν, σύμφωνα με αναφορές, την αεροπορική βάση Μουαφάκ Σάλτι, όπου σταθμεύουν αμερικανικές μοίρες F-35 και F-15. Οι ιορδανικές δυνάμεις δήλωσαν ότι η αεράμυνά τους, συμπεριλαμβανομένων συστημάτων Patriot αμερικανικής προέλευσης, αναχαίτισε τους εισερχόμενους πυραύλους.</p>
+  <p>Αναφέρθηκε επίσης επίθεση με drone κατά του αρχηγείου του 5ου Στόλου των ΗΠΑ στο Μπαχρέιν. Η IRGC υποστήριξε ότι κατέστρεψε δεκαοκτώ στόχους σε δύο αμερικανικές αεροπορικές βάσεις στο Κουβέιτ, σε δύο διαδοχικά κύματα επιθέσεων.</p>
+
+  <h2>Το κλείσιμο του Στενού του Ορμούζ</h2>
+  <p>Το πιο σημαντικό: το Ιράν κήρυξε το Στενό του Ορμούζ κλειστό για τη ναυσιπλοΐα, προειδοποιώντας ότι κάθε πλοίο που θα επιχειρούσε να διασχίσει θα θεωρούνταν στόχος. Η Τεχεράνη υποστήριξε, χωρίς ανεξάρτητη επιβεβαίωση, ότι δύο πλοία είχαν ήδη χτυπηθεί.</p>
+  <p>Το στενό διοχετεύει περίπου το ένα πέμπτο της παγκόσμιας ροής πετρελαίου, και ακόμη και μια βραχύχρονη διακοπή μπορεί να προκαλέσει σοκ στις ενεργειακές αγορές. Η CENTCOM αμφισβήτησε την έκταση των ιρανικών ισχυρισμών, δηλώνοντας ότι η εμπορική ναυσιπλοΐα συνέχιζε να διέρχεται από το στενό και διαψεύδοντας ότι χτυπήθηκε οποιοδήποτε αμερικανικό πολεμικό πλοίο.</p>
+
+  <div class="callout"><p>«Έχουμε συμφωνία.» — Πρόεδρος Ντόναλντ Τραμπ, ανακοινώνοντας την ακύρωση ενός νέου κύκλου προγραμματισμένων πληγμάτων</p></div>
+
+  <h2>Μια ξαφνική ανατροπή</h2>
+  <p>Η κλιμάκωση φαινόταν να βρίσκεται στα πρόθυρα περαιτέρω επέκτασης. Σύμφωνα με αναφορές, ο Τραμπ είχε εγκρίνει έναν νέο κύκλο πληγμάτων κατά ιρανικών στόχων για το επόμενο βράδυ. Ώρες πριν την προγραμματισμένη εκτόξευση, ωστόσο, ο πρόεδρος ανακοίνωσε ότι η επιχείρηση ακυρώθηκε.</p>
+
+  <h2>Τι περιλαμβάνει το πλαίσιο</h2>
+  <p>Σύμφωνα με στοιχεία που προέκυψαν από ιρανικά κρατικά μέσα και επιβεβαιώθηκαν στη συνέχεια από αμερικανικά και διεθνή μέσα, το πλαίσιο, που περιγράφεται ως μνημόνιο κατανόησης 14 σημείων, περιλαμβάνει μόνιμη κατάπαυση του πυρός σε όλα τα μέτωπα, συμπεριλαμβανομένου του Λιβάνου, δέσμευση των ΗΠΑ για μη ανάμειξη στις εσωτερικές υποθέσεις του Ιράν, πλήρη άρση του ναυτικού αποκλεισμού εντός 30 ημερών, απόσυρση αμερικανικών δυνάμεων από την ευρύτερη περιοχή γύρω από το Ιράν, και επαναλειτουργία του Στενού του Ορμούζ εντός 30 ημερών υπό ιρανική διαχείριση. Σε αντάλλαγμα, η Ουάσιγκτον φέρεται να προσφέρει σταδιακή άρση κυρώσεων ανάλογα με τη συμμόρφωση της Τεχεράνης, μαζί με το πλαίσιο ενός σχεδίου ανοικοδόμησης της ιρανικής οικονομίας ύψους περίπου 300 δισεκατομμυρίων δολαρίων.</p>
+
+  <div class="data-grid">
+    <div class="data-card"><div class="value">12</div><div class="label">Βαλλιστικοί Πύραυλοι</div></div>
+    <div class="data-card"><div class="value">18</div><div class="label">Στόχοι που Επλήγησαν</div></div>
+    <div class="data-card"><div class="value">30</div><div class="label">Ημέρες για Επαναλειτουργία</div></div>
+  </div>
+
+  <h2>Μια αβέβαιη πορεία μπροστά</h2>
+  <p>Αξιωματούχοι και από τις δύο πλευρές προειδοποίησαν ότι το έγγραφο παραμένει προσχέδιο και όχι υπογεγραμμένη συμφωνία, με τα ιρανικά κρατικά μέσα να σημειώνουν ότι «πρέπει να οριστικοποιηθεί από τα αρμόδια θεσμικά όργανα». Ο Τραμπ άφησε ανοιχτό το ενδεχόμενο επίσημης υπογραφής ακόμη και αυτό το Σαββατοκύριακο στην Ευρώπη, με τον αντιπρόεδρο Βανς να αναμένεται να παραστεί.</p>
+  <p>Η ταχύτητα με την οποία κλιμακώθηκε η αντιπαράθεση, από την απώλεια ενός ελικοπτέρου σε πλήγματα σε τέσσερις χώρες εντός 48 ωρών, δείχνει πόσο εύκολα μπορεί να καταρρεύσει η ισορροπία μετά τον Απρίλιο. Αγορές, κυβερνήσεις της περιοχής και το Ισραήλ, του οποίου η θέση επί του προσχεδίου δεν έχει ακόμη γνωστοποιηθεί, θα παρακολουθούν στενά αν αυτό το πλαίσιο θα κρατήσει εκεί όπου η εκεχειρία του Απριλίου τελικά κλονίστηκε.</p>
+
+  <div class="tag-list"><span class="tag">Ιράν</span><span class="tag">ΗΠΑ</span><span class="tag">Στενό Ορμούζ</span><span class="tag">CENTCOM</span><span class="tag">Εκεχειρία</span><span class="tag">Μέση Ανατολή</span></div>
+</div>
+</div>
+
+<!-- ========== FRENCH ========== -->
+
+
+<!-- ========== DANISH ========== -->
+
+
+<!-- ========== SWEDISH ========== -->
+
+
+<section class="xw" id="fb-next"><div class="hd"><h2>Διαβάστε στη συνέχεια</h2><a href="/el/archive.html">Όλα τα άρθρα</a></div><div class="xg g3"><a class="xc" href="/el/strategic-outlook-2027-europe-era-of-strategic-uncertainty.html"><div class="pic"><img src="/assets/thumbs/strategic-outlook-2027-map-cover.jpg" alt="" loading="lazy"></div><span class="xk">Ειδική έκδοση</span><h3>Στρατηγικές Προοπτικές 2027: Η Ευρώπη σε μια εποχή στρατηγικής αβεβαιότητας</h3><span class="xd">1 Ιανουαρίου 2027 · Επικαιροποίηση 2 Ιανουαρίου 2027</span></a><a class="xc" href="/el/strategic-monitor-04-week-52-2026.html"><div class="pic"><img src="/assets/thumbs/monitor04-cover.jpg" alt="" loading="lazy"></div><span class="xk">Monitor</span><h3>Εβδομαδιαία Στρατηγική Επισκόπηση W52 — Η ευρωπαϊκή ασφάλεια σε στρατηγικό σταυροδρόμι</h3><span class="xd">26 Δεκεμβρίου 2026</span></a><a class="xc" href="/el/ukraine-ceasefire-monitoring-verification-lasting-peace-analysis.html"><div class="pic"><img src="/assets/thumbs/ukrverif-cover.jpg" alt="" loading="lazy"></div><span class="xk">Με απλά λόγια</span><h3>Από την εκεχειρία στη διαρκή ειρήνη: Η πρόκληση της επιτήρησης στην Ουκρανία</h3><span class="xd">24 Δεκεμβρίου 2026 · Επικαιροποίηση 26 Δεκεμβρίου</span></a></div></section><footer id="fbf"><div class="xw"><b>Frontline Brief</b><a href="/el/archive.html">Όλα τα άρθρα</a><a href="/el/about.html">Σχετικά</a><a href="/el/standards.html">Συντακτικές αρχές</a><a href="/el/strategic-monitor.html">Strategic Monitor</a><a href="/el/strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. Ανεξάρτητη ανάλυση από τον Νικόλαο Χουρίδη. Χωρίς κυβερνητική σχέση.</small></div></footer>
+
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;b5dc2ef468f04958957748a9eec060e4&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/home.js"></script><script src="assets/fb.js"></script>
+
+
+</body></html>

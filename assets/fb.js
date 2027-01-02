@@ -10,25 +10,32 @@ sv:{nav:['Geopolitik','Försvar','Östra Medelhavet','Energi och sjöfart','Cybe
 const CA=['strategic-affairs','defence-policy','eastern-mediterranean','geo-economics','cybersecurity'];
 const KI={en:['Analysis','Explainer','Brief','Risk assessment','Monitor','Special edition'],el:['Ανάλυση','Με απλά λόγια','Σύντομη είδηση','Εκτίμηση κινδύνου','Monitor','Ειδική έκδοση'],fr:['Analyse','Décryptage','Brève','Évaluation des risques','Monitor','Édition spéciale'],da:['Analyse','Forklaret','Kort nyt','Risikovurdering','Monitor','Særudgave'],sv:['Analys','Förklarat','Kort nytt','Riskbedömning','Monitor','Specialutgåva']};
 const KX={ANALYSIS:0,EXPLAINER:1,BRIEF:2,'NEWS BRIEF':2,'RISK ASSESSMENT':3,MONITOR:4,'SPECIAL EDITION':5};
-let lang='en';try{const s=localStorage.getItem('preferred-lang');if(LL.includes(s))lang=s}catch(e){}
+// PL: language of a page that lives under /el/, /fr/, /da/ or /sv/. English pages sit at the root.
+const PL=document.documentElement.dataset.pl||'';let lang=PL||'en',pref='';try{pref=localStorage.getItem('preferred-lang')||''}catch(e){}
+const pre=(l=lang)=>l==='en'?'/':'/'+l+'/',WEB=location.protocol.startsWith('http'),file=()=>{let f=location.pathname.split('/').pop();if(f==='index')f='';return f&&!f.endsWith('.html')?f+'.html':f};
+const goTo=l=>pre(l)+(file()==='index.html'?'':file())+location.hash;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),$=s=>document.querySelector(s);
-const tx=(a,k)=>esc(a[k][lang]||a[k].en),href=a=>a.u;
+const tx=(a,k)=>esc(a[k][lang]||a[k].en),href=a=>(a.l&&!a.l.includes(lang)?'/':pre())+a.u;
 const kind=a=>a.k==='BREAKING NEWS'?`<span class="xk r">${U[lang].brk}</span>`:`<span class="xk">${KI[lang][KX[a.k]??0]}</span>`;
-const pic=a=>`<div class="pic"><img src="assets/thumbs/${a.p}" alt="" loading="lazy"></div>`;
+const pic=a=>`<div class="pic"><img src="/assets/thumbs/${a.p}" alt="" loading="lazy"></div>`;
 const card=(a,p=1)=>`<a class="xc" href="${href(a)}">${a.p?pic(a):''}${kind(a)}<h3>${tx(a,'t')}</h3>${p?`<p>${short(tx(a,'x'))}</p>`:''}<span class="xd">${tx(a,'d')}</span></a>`;
 const short=s=>{if(s.length<170)return s;const m=s.slice(0,190).match(/^.{40,}[.;?!](?=\s)/);return m?m[0]:s.slice(0,s.lastIndexOf(' ',140))+' …'};
-const has=()=>{const p=LL.filter(l=>own(l));return p.length?p:LL};
+const has=()=>{const s=document.documentElement.dataset.ls;if(s)return s.split(' ');const p=LL.filter(l=>own(l));return p.length?p:$('#m,.ar')?LL:[lang]};
 const langs=()=>`<div class="lang" role="group" aria-label="Language">${has().map(l=>`<button data-l="${l}" aria-pressed="${l===lang}" lang="${l}">${NM[l]}</button>`).join('')}</div>`;
 function chrome(){const u=U[lang];document.documentElement.lang=lang;
-$('#fbh').innerHTML=`<div class="xw bar"><a class="brand" href="index.html"><img src="assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a>${langs()}<a class="ic" href="archive.html" aria-label="${u.search}"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a><button class="ic" id="mb" aria-label="${u.menu}" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div><nav class="nav"><div class="xw"><ul>${u.nav.map((n,i)=>`<li><a href="archive.html#${CA[i]}">${n}</a></li>`).join('')}<li><a href="archive.html#monitor">${u.mon}</a></li></ul>${langs()}</div></nav>`;
-$('#fbf').innerHTML=`<div class="xw"><b>Frontline Brief</b><a href="archive.html">${u.arc}</a><a href="about.html">${u.about}</a><a href="standards.html">${u.std}</a><a href="strategic-monitor.html">${u.mon}</a><a href="strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. ${u.foot}</small></div>`;
+$('#fbh').innerHTML=`<div class="xw bar"><a class="brand" href="${pre()}"><img src="/assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a>${langs()}<a class="ic" href="${pre()}archive.html" aria-label="${u.search}"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a><button class="ic" id="mb" aria-label="${u.menu}" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div><nav class="nav"><div class="xw"><ul>${u.nav.map((n,i)=>`<li><a href="${pre()}archive.html#${CA[i]}">${n}</a></li>`).join('')}<li><a href="${pre()}archive.html#monitor">${u.mon}</a></li></ul>${langs()}</div></nav>`;
+$('#fbf').innerHTML=`<div class="xw"><b>Frontline Brief</b><a href="${pre()}archive.html">${u.arc}</a><a href="${pre()}about.html">${u.about}</a><a href="${pre()}standards.html">${u.std}</a><a href="${pre()}strategic-monitor.html">${u.mon}</a><a href="${pre()}strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. ${u.foot}</small></div>`;
 $('#mb').onclick=e=>{const o=$('.nav').classList.toggle('on');e.currentTarget.setAttribute('aria-expanded',o)};
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setL(b.dataset.l))}
-const own=l=>[...document.querySelectorAll('.lt,.lb')].find(b=>(b.getAttribute('onclick')||'').includes("'"+l+"'"));
-function setL(l){lang=l;try{localStorage.setItem('preferred-lang',l)}catch(e){}const b=own(l);if(b)b.click();boot()}
+const own=l=>[...document.querySelectorAll('[onclick*=setLang]')].find(b=>(b.getAttribute('onclick')||'').includes("'"+l+"'"));
+function show(l){lang=l;const b=own(l);if(b)b.click();boot()}
+function setL(l){try{localStorage.setItem('preferred-lang',l)}catch(e){}if(WEB)location.href=goTo(l);else show(l)}
+if(!PL&&LL.includes(pref)&&!$('#m,.ar')&&!LL.some(own))lang=pref;
+// A reader who chose a language before, and opens the English address, is sent to that language.
+const jump=WEB&&!PL&&pref&&pref!=='en'&&LL.includes(pref)&&has().includes(pref)&&LL.filter(own).concat($('#m,.ar')?LL:[]).includes(pref);if(jump)location.replace(goTo(pref));
 const tags={ANALYSIS:0,EXPLAINER:1,BRIEF:2,'NEWS BRIEF':2,'RISK ASSESSMENT':3,'SPECIAL EDITION':5,MONITOR:4,'STRATEGIC MONITOR':4};
 function related(){const r=$('#fb-next');if(!r||!window.HOME)return;const me=location.pathname.split('/').pop().replace(/\.html$/,''),c=document.body.dataset.cat,
 p=HOME.all.filter(a=>a.p&&a.u.replace('.html','')!==me),s=[...p.filter(a=>a.c===c),...p.filter(a=>a.c!==c)].slice(0,3);
-r.innerHTML=`<div class="hd"><h2>${U[lang].next}</h2><a href="archive.html">${U[lang].arc}</a></div><div class="xg g3">${s.map(a=>card(a,0)).join('')}</div>`}
+r.innerHTML=`<div class="hd"><h2>${U[lang].next}</h2><a href="${pre()}archive.html">${U[lang].arc}</a></div><div class="xg g3">${s.map(a=>card(a,0)).join('')}</div>`}
 function boot(){chrome();document.querySelectorAll('.meta-tag').forEach(t=>{const k=t.dataset.k||(t.dataset.k=t.textContent.trim().toUpperCase());if(k==='BREAKING NEWS'){t.textContent=U[lang].brk;t.classList.add('r')}else if(k in tags)t.textContent=KI[lang][tags[k]]});related();window.draw&&window.draw()}
-if(document.body.classList.contains('pg'))addEventListener('load',()=>{if(!has().includes(lang))lang='en';if(own(lang)){if(lang!=='en'&&!own(lang).classList.contains('active'))own(lang).click()}boot()});
+if(document.body.classList.contains('pg'))addEventListener('load',()=>{if(!jump)boot()});

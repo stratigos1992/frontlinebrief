@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="sv" data-pl="sv" data-ls="en el fr da sv"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/"><title>FCAS Slut: Hur Europas Mest Ambitiösa Stridsflygprogram Kollapsade — Frontline Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<style>
+:root{--navy:#fff;--steel:#e9edf2;--cold:#131b25;--amber:#85600f;--muted:#566271;--border:#d9dee4;--teal:#0f6e66;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--cold);line-height:1.7;}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 48px;border-bottom:.5px solid var(--border);position:sticky;top:0;z-index:100;background:var(--navy);}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.logo-icon{width:28px;height:28px;border:1.5px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;}
+.rring{position:absolute;border:1px solid var(--amber);border-radius:50%;opacity:0;animation:rp 2.4s ease-out infinite;}
+.rring:nth-child(1){width:28px;height:28px;animation-delay:0s;}
+.rring:nth-child(2){width:46px;height:46px;animation-delay:.8s;}
+.rring:nth-child(3){width:64px;height:64px;animation-delay:1.6s;}
+@keyframes rp{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.4)}}
+.ldot{width:6px;height:6px;background:var(--amber);border-radius:50%;z-index:1;}
+.ltext{display:flex;flex-direction:column;line-height:1;}
+.lmain{font-family:'Source Serif 4',serif;font-size:16px;font-weight:700;letter-spacing:.08em;color:var(--cold);text-transform:uppercase;}
+.lsub{font-size:8px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;margin-top:3px;}
+.nav-back{font-size:12px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:6px;}
+.nav-back:hover{color:var(--cold);}
+.hero{padding:64px 48px 48px;max-width:860px;margin:0 auto;}
+.article-meta{display:flex;align-items:center;gap:14px;margin-bottom:24px;flex-wrap:wrap;}
+.meta-tag{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(232,160,32,.12);color:var(--amber);border:.5px solid rgba(232,160,32,.3);}
+.meta-analysis{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(79,209,197,.1);color:var(--teal);border:.5px solid rgba(79,209,197,.3);}
+.meta-date,.meta-read{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;}
+.article-title{font-family:'Source Serif 4',serif;font-size:44px;font-weight:700;line-height:1.1;margin-bottom:16px;}
+.article-title em{font-style:italic;color:var(--amber);}
+.article-subtitle{font-size:18px;font-weight:300;color:var(--muted);line-height:1.7;max-width:640px;margin-bottom:32px;}
+.article-byline{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:.5px solid var(--border);border-bottom:.5px solid var(--border);}
+.byline-avatar{width:36px;height:36px;border-radius:50%;background:var(--steel);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--amber);flex-shrink:0;}
+.byline-name{font-size:13px;font-weight:500;color:var(--cold);}
+.byline-role{font-size:12px;color:var(--muted);}
+.carousel{max-width:860px;margin:0 auto;padding:0 48px 40px;}
+.carousel-wrap{width:100%;max-width:480px;margin:0 auto;}
+.carousel-frame{position:relative;border-radius:10px;overflow:hidden;border:.5px solid var(--border);background:var(--steel);width:100%;}
+.carousel-track{display:flex;flex-wrap:nowrap;width:500%;transition:transform .4s ease;will-change:transform;}
+.cslide{width:20%;flex-shrink:0;}
+.cslide img{width:100%;height:auto;display:block;}
+.carousel-nav{display:flex;justify-content:center;gap:8px;margin-top:14px;}
+.cdot{width:8px;height:8px;border-radius:50%;background:var(--border);border:none;cursor:pointer;transition:background .2s;}
+.cdot.active{background:var(--amber);}
+.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);border:.5px solid var(--border);color:var(--cold);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;}
+.carousel-arrow.prev{left:10px;}
+.carousel-arrow.next{right:10px;}
+.paths-section{max-width:860px;margin:0 auto;padding:0 48px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+.path-card{background:#eef1f4;border-radius:10px;padding:24px;border:.5px solid rgba(138,155,176,.15);position:relative;}
+.path-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;border-radius:4px 0 0 4px;}
+.path-card.preferred::before{background:var(--amber);}
+.path-card.viable::before{background:var(--teal);}
+.path-card.fallback::before{background:var(--muted);}
+.path-badge{font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;border-radius:10px;margin-bottom:10px;display:inline-block;}
+.path-card.preferred .path-badge{background:rgba(232,160,32,.15);color:var(--amber);border:.5px solid rgba(232,160,32,.4);}
+.path-card.viable .path-badge{background:rgba(79,209,197,.12);color:var(--teal);border:.5px solid rgba(79,209,197,.3);}
+.path-card.fallback .path-badge{background:rgba(138,155,176,.1);color:var(--muted);border:.5px solid rgba(138,155,176,.3);}
+.path-title{font-family:'Source Serif 4',serif;font-size:20px;font-weight:700;color:var(--cold);margin-bottom:8px;}
+.path-desc{font-size:13px;color:var(--muted);line-height:1.6;}
+.stats-row{max-width:860px;margin:0 auto;padding:0 48px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.stat-card{background:var(--steel);border-radius:8px;padding:20px;text-align:center;}
+.stat-num{font-size:28px;font-weight:700;color:var(--amber);font-family:'Source Serif 4',serif;line-height:1;}
+.stat-label{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5;}
+.article-body{max-width:680px;margin:0 auto;padding:0 48px 64px;}
+.lang-toggle{display:flex;gap:4px;margin-bottom:40px;}
+.lt{font-size:11px;font-weight:500;padding:5px 14px;border-radius:20px;border:.5px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s;}
+.lt.active{background:var(--amber);color:var(--navy);border-color:var(--amber);}
+.lang-section{display:none;}
+.lang-section.active{display:block;}
+h2{font-family:'Source Serif 4',serif;font-size:26px;font-weight:600;color:var(--cold);margin:40px 0 16px;}
+p{font-size:16px;color:#26303b;margin-bottom:20px;line-height:1.85;}
+.pull-quote{border-left:3px solid var(--amber);padding:16px 24px;margin:32px 0;background:rgba(232,160,32,.06);border-radius:0 8px 8px 0;}
+.pull-quote p{font-family:'Source Serif 4',serif;font-size:20px;font-style:italic;color:var(--cold);margin:0;line-height:1.5;}
+.timeline{margin:32px 0;}
+.tl-item{display:flex;gap:16px;margin-bottom:16px;}
+.tl-dot{width:10px;height:10px;border-radius:50%;background:var(--amber);margin-top:5px;flex-shrink:0;position:relative;z-index:2;}
+.tl-item:not(:last-child) .tl-dot::after{content:'';position:absolute;left:4px;top:10px;width:2px;height:calc(100% + 10px);background:rgba(232,160,32,.2);}
+.tl-date{font-size:11px;color:var(--amber);font-weight:700;letter-spacing:.08em;white-space:nowrap;}
+.tl-text{font-size:14px;color:var(--muted);line-height:1.5;margin-top:2px;}
+.sources{max-width:680px;margin:0 auto;padding:32px 48px 48px;border-top:.5px solid var(--border);}
+.sources-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.sources p{font-size:12px;color:var(--muted);margin-bottom:6px;}
+footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.foot-brand{font-family:'Source Serif 4',serif;font-size:13px;font-weight:600;}
+.foot-txt{font-size:10px;color:var(--muted);}
+@media(max-width:768px){
+  nav{padding:14px 20px;}
+  .hero,.paths-section,.stats-row,.article-body,.sources,.carousel{padding-left:20px;padding-right:20px;}
+  .article-title{font-size:30px;}
+  .paths-section,.stats-row{grid-template-columns:1fr;}
+  footer{padding:20px;}
+}
+</style>
+<link rel="canonical" href="https://frontlinebrief.org/sv/fcas-collapse-team-gen6-2026.html"><meta property="og:locale" content="sv_SE"><!--hl--><link rel="alternate" hreflang="en" href="https://frontlinebrief.org/fcas-collapse-team-gen6-2026.html"><link rel="alternate" hreflang="el" href="https://frontlinebrief.org/el/fcas-collapse-team-gen6-2026.html"><link rel="alternate" hreflang="fr" href="https://frontlinebrief.org/fr/fcas-collapse-team-gen6-2026.html"><link rel="alternate" hreflang="da" href="https://frontlinebrief.org/da/fcas-collapse-team-gen6-2026.html"><link rel="alternate" hreflang="sv" href="https://frontlinebrief.org/sv/fcas-collapse-team-gen6-2026.html"><link rel="alternate" hreflang="x-default" href="https://frontlinebrief.org/fcas-collapse-team-gen6-2026.html"><!--/hl-->
+<meta property="og:title" content="FCAS Slut: Hur Europas Mest Ambitiösa Stridsflygprogram Kollapsade">
+<meta property="og:description" content="Nio år, 3,2 miljarder euro, noll flygplan. Nu är Team Gen 6, GCAP eller F-35 Berlins tre vägar — och europeisk luftmakts framtid hänger på valet.">
+<meta property="og:image" content="https://frontlinebrief.org/assets/fcas-collapse-en.jpg">
+<meta property="og:url" content="https://frontlinebrief.org/sv/fcas-collapse-team-gen6-2026.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style id="fb-brand">.lmain,.lsub{white-space:nowrap}@media(max-width:768px){.lsub{display:none}}</style>
+<link rel="stylesheet" href="assets/fb.css"></head>
+
+<body class="pg" data-cat="strategic-affairs">
+
+<header id="fbh"><div class="xw bar"><a class="brand" href="/sv/"><img src="/assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="true" lang="sv">SV</button></div><a class="ic" href="/sv/archive.html" aria-label="Sök"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg></a><button class="ic" id="mb" aria-label="Meny" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div><nav class="nav"><div class="xw"><ul><li><a href="/sv/archive.html#strategic-affairs">Geopolitik</a></li><li><a href="/sv/archive.html#defence-policy">Försvar</a></li><li><a href="/sv/archive.html#eastern-mediterranean">Östra Medelhavet</a></li><li><a href="/sv/archive.html#geo-economics">Energi och sjöfart</a></li><li><a href="/sv/archive.html#cybersecurity">Cybersäkerhet och infrastruktur</a></li><li><a href="/sv/archive.html#monitor">Strategic Monitor</a></li></ul><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="true" lang="sv">SV</button></div></div></nav></header>
+
+<section class="hero">
+  <div class="article-meta">
+    <span class="meta-tag" data-k="STRATEGIC AFFAIRS">Strategic Affairs</span>
+    <span class="meta-analysis">In-depth Analysis</span>
+    <span class="meta-date">18 juni 2026</span>
+    <span class="meta-read"><i class="ti ti-clock" style="font-size:13px"></i> 8 min read</span>
+  </div>
+  <h1 class="article-title">FCAS Slut: Hur Europas Mest Ambitiösa Stridsflygprogram Kollapsade</h1>
+  <p class="article-subtitle">Nio år, 3,2 miljarder euro, noll flygplan. Nu är Team Gen 6, GCAP eller F-35 Berlins tre vägar — och europeisk luftmakts framtid hänger på valet.</p>
+  <div class="article-byline">
+    <div class="byline-avatar">NC</div>
+    <div>
+      <div class="byline-name">Nikolaos Chouridis</div>
+      <div class="byline-role">Independent Analyst</div>
+    </div>
+  </div>
+</section>
+
+<div class="carousel">
+  <div class="carousel-wrap">
+  <div class="carousel-frame">
+    <div class="carousel-track" id="ctrack" style="transform: translateX(-80%);">
+      <div class="cslide"><img src="assets/fcas-collapse-en.jpg" alt="FCAS Collapse — English"></div>
+      <div class="cslide"><img src="assets/fcas-collapse-el.jpg" alt="FCAS Collapse — Ελληνικά"></div>
+      <div class="cslide"><img src="assets/fcas-collapse-fr.jpg" alt="FCAS Collapse — Français"></div>
+      <div class="cslide"><img src="assets/fcas-collapse-da.jpg" alt="FCAS Collapse — Dansk"></div>
+      <div class="cslide"><img src="assets/fcas-collapse-sv.jpg" alt="FCAS Collapse — Svenska"></div>
+    </div>
+    <button class="carousel-arrow prev" onclick="cmove(-1)"><i class="ti ti-chevron-left"></i></button>
+    <button class="carousel-arrow next" onclick="cmove(1)"><i class="ti ti-chevron-right"></i></button>
+  </div>
+  </div>
+  <div class="carousel-nav">
+    <button class="cdot" onclick="cgo(0)"></button>
+    <button class="cdot" onclick="cgo(1)"></button>
+    <button class="cdot" onclick="cgo(2)"></button>
+    <button class="cdot" onclick="cgo(3)"></button>
+    <button class="cdot active" onclick="cgo(4)"></button>
+  </div>
+</div>
+
+<div class="paths-section">
+  <div class="path-card preferred">
+    <div class="path-badge">① Preferred</div>
+    <div class="path-title">Team Gen 6</div>
+    <div class="path-desc">Eight German companies led by Airbus, plus Spain's Indra-led group, lobbying for an Airbus-led European sixth-generation fighter with Saab as potential partner. Berlin's national aviation strategy requires Airbus to co-lead any future German fighter.</div>
+  </div>
+  <div class="path-card viable">
+    <div class="path-badge">② Viable</div>
+    <div class="path-title">Join GCAP</div>
+    <div class="path-desc">UK-Italy-Japan's Global Combat Air Programme has functioning governance, a 2035 service-entry target, and Leonardo CEO Mariani has publicly welcomed German participation — but warned the programme's 2035 deadline is non-negotiable.</div>
+  </div>
+  <div class="path-card fallback">
+    <div class="path-badge">③ Fallback</div>
+    <div class="path-title">Order More F-35s</div>
+    <div class="path-desc">Defence Minister Pistorius has explicitly named the F-35 as an option. Germany already operates F-35As as Tornado replacements. Procuring more would be the fastest path to capability — but would end Germany's sixth-generation ambitions entirely.</div>
+  </div>
+</div>
+
+<div class="stats-row">
+  <div class="stat-card">
+    <div class="stat-num">€100bn</div>
+    <div class="stat-label">Programme valuation — cancelled with no prototype ever flown</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">9 years</div>
+    <div class="stat-label">2017–2026 · from Macron-Merkel announcement to Merz-Macron cancellation</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">2050s</div>
+    <div class="stat-label">Eurofighter Typhoon now has no agreed European replacement</div>
+  </div>
+</div>
+
+<div class="article-body">
+  
+
+  
+
+  
+
+  
+
+  
+
+  <div id="lang-sv" class="lang-section active">
+    <h2>Hur det slutade</h2>
+    <p>Det politiska avvecklingen var ren och snabb. Den 5 juni, i utkanten av EU-Västra Balkantoppmötet i Tivat, Montenegro, meddelade förbundskansler Friedrich Merz president Emmanuel Macron att Tyskland inte skulle fortsätta utvecklingen av den bemannade Next Generation Fighter. Det offentliga tillkännagivandet följde den 8 juni, samordnat med öppningen av ILA Berlin. Försvarsminister Boris Pistorius formulerade epitafet rakt på sak: "Det var ett ambitiöst, storskaligt europeiskt projekt som nu kollapsar inför verkligheten." Dagen därpå presenterade åtta tyska företag Team Gen 6.</p>
+    <p>Det som tekniskt sett dör är den bemannade jaktplanet. Combat cloud-arkitekturen, fjärrstyrda bärare och EUMET-motorkonsortiet överlever. Merz uppmanade själv på ILA att combat cloud ska bli ett centralt tysk-franskt projekt.</p>
+
+    <h2>Vad som verkligen dödade programmet</h2>
+    <p>Kollapsen var inte plötslig. Den var ackumuleringen av nio år av en olöslig strukturell motsättning. Frankrike och Tyskland ville inte ha samma flygplan. Frankrike krävde en hangarfartygskapabel, nukleär-certifierad plattform. Tyskland och Spanien behövde ett konventionellt luftöverlägsenhetsjaktplan med lång räckvidd. Ovanpå de divergerande kraven låg en mer grundläggande tvist: vem leder. Dassault insisterade på "bäste idrottare"-principen. Airbus krävde verklig paritet. Under 2025 rapporterades att Dassault sökte upp till 80% av industriandelen. En medlingsprocess efter en Macron-Merz-middag i Bryssel den 18 mars 2026 misslyckades. Nio år och ca 3,2 miljarder euro producerade inget flygande flygplan, ingen slutgiltig design, inget undertecknat industriavtal.</p>
+
+    <div class="pull-quote"><p>FCAS misslyckades inte för att teknologin var utom räckhåll. Det misslyckades för att det industriella samarbetsramverket inte överlevde verklig konkurrens mellan Frankrike och Tyskland.</p></div>
+
+    <h2>Vad det innebär för europeisk luftmakt</h2>
+    <p>Den strategiska bilden är dyster. Eurofighter Typhoon — det flygplan FCAS var tänkt att efterfölja — saknar nu en överenskommen europeisk efterträdare i sikte. UK, Italien och Japan driver på med GCAP. USA utvecklar F-47. Kina har offentligt flugit inte ett utan två sjättegeneration-prototyper. Europas kollektiva svar på allt detta har just ställts in. GCAP har rört sig snabbare inte för att UK-Italien-Japan-samarbete är lättare, utan för att de tre partnerna 2022 kom överens om ett gemensamt styrt industriellt ramverk som strukturellt hindrade en enskild partner från att kräva ensidigt ledarskap. Det var exakt den överenskommelse Dassault avvisade. Berlins beslut väntas hösten 2026.</p>
+  </div>
+</div>
+
+<div class="sources">
+  <div class="sources-title">Sources</div>
+  <p>Defense News — German, Spanish FCAS companies rally to preserve breakthrough fighter tech (11 June 2026, Sebastian Sprenger)</p>
+  <p>The Aviationist — German Industry Announces "Team Gen 6" to Develop FCAS Alternative (12 June 2026)</p>
+  <p>TechTimes — Germany Kills €100 Billion FCAS Fighter at ILA Berlin (10 June 2026)</p>
+  <p>Grosswald Signal No. 77 — Germany and France Abandon the Joint FCAS Fighter (8–10 June 2026)</p>
+  <p>MiGFlug.com — FCAS Dead, Germany Eyes GCAP Entry; Team Gen 6: Eight German Companies Build a Fighter Without France (June 2026)</p>
+  <p>DEFENSEMAGAZINE.com — End of an Ambitious Dream: FCAS Cancelled (June 2026)</p>
+  <p>Bundesregierung / Élysée Palace — Official statements, 8 June 2026</p>
+  <p>Defence Minister Boris Pistorius — ILA Berlin press conference, 8 June 2026</p>
+  <p>Leonardo CEO Lorenzo Mariani — GCAP openness statement (Defense News, 10 June 2026)</p>
+</div>
+
+<section class="xw" id="fb-next"><div class="hd"><h2>Läs vidare</h2><a href="/sv/archive.html">Alla artiklar</a></div><div class="xg g3"><a class="xc" href="/sv/strategic-outlook-2027-europe-era-of-strategic-uncertainty.html"><div class="pic"><img src="/assets/thumbs/strategic-outlook-2027-map-cover.jpg" alt="" loading="lazy"></div><span class="xk">Specialutgåva</span><h3>Strategisk utblick 2027: Europa i en tid av strategisk osäkerhet</h3><span class="xd">1 januari 2027 · Uppdaterad 2 januari 2027</span></a><a class="xc" href="/sv/strategic-monitor-04-week-52-2026.html"><div class="pic"><img src="/assets/thumbs/monitor04-cover.jpg" alt="" loading="lazy"></div><span class="xk">Monitor</span><h3>Weekly Strategic Monitor W52 — Europas säkerhet vid ett strategiskt vägskäl</h3><span class="xd">26 december 2026</span></a><a class="xc" href="/sv/ukraine-ceasefire-monitoring-verification-lasting-peace-analysis.html"><div class="pic"><img src="/assets/thumbs/ukrverif-cover.jpg" alt="" loading="lazy"></div><span class="xk">Förklarat</span><h3>Från vapenvila till varaktig fred: Ukrainas utmaning med övervakning och verifiering</h3><span class="xd">24 december 2026 · Uppdaterad 26 december</span></a></div></section><footer id="fbf"><div class="xw"><b>Frontline Brief</b><a href="/sv/archive.html">Alla artiklar</a><a href="/sv/about.html">Om</a><a href="/sv/standards.html">Redaktionella principer</a><a href="/sv/strategic-monitor.html">Strategic Monitor</a><a href="/sv/strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. Oberoende analys av Nikolaos Chouridis. Utan koppling till någon regering.</small></div></footer>
+
+<script>let cIndex=0;function cgo(i){cIndex=i;document.getElementById('ctrack').style.transform='translateX(-'+(i*20)+'%)';document.querySelectorAll('.cdot').forEach((d,j)=>d.classList.toggle('active',j===i));}function cmove(dir){cIndex=(cIndex+dir+5)%5;cgo(cIndex);}</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;b5dc2ef468f04958957748a9eec060e4&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/home.js"></script><script src="assets/fb.js"></script>
+
+
+</body></html>

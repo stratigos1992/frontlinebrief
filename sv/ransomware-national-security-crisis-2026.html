@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="sv" data-pl="sv" data-ls="en el fr da sv"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/"><title>Ransomware: när en cyberattack blir en kris för den nationella säkerheten — Frontline Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<meta name="description" content="Från sjukhus och myndigheter till kritisk infrastruktur har ransomware visat att en digital attack kan få följder långt utanför it-avdelningen. Det verkliga …">
+<meta property="og:title" content="Ransomware: när en cyberattack blir en kris för den nationella säkerheten">
+<meta property="og:description" content="Från sjukhus och myndigheter till kritisk infrastruktur har ransomware visat att en digital attack kan få följder långt utanför it-avdelningen. Det verkliga …">
+<meta property="og:image" content="https://frontlinebrief.org/assets/ransomware-crisis-hero.jpg">
+<meta property="og:url" content="https://frontlinebrief.org/sv/ransomware-national-security-crisis-2026.html">
+<link rel="canonical" href="https://frontlinebrief.org/sv/ransomware-national-security-crisis-2026.html"><meta property="og:locale" content="sv_SE"><!--hl--><link rel="alternate" hreflang="en" href="https://frontlinebrief.org/ransomware-national-security-crisis-2026.html"><link rel="alternate" hreflang="el" href="https://frontlinebrief.org/el/ransomware-national-security-crisis-2026.html"><link rel="alternate" hreflang="fr" href="https://frontlinebrief.org/fr/ransomware-national-security-crisis-2026.html"><link rel="alternate" hreflang="da" href="https://frontlinebrief.org/da/ransomware-national-security-crisis-2026.html"><link rel="alternate" hreflang="sv" href="https://frontlinebrief.org/sv/ransomware-national-security-crisis-2026.html"><link rel="alternate" hreflang="x-default" href="https://frontlinebrief.org/ransomware-national-security-crisis-2026.html"><!--/hl-->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style id="fb-brand">.lmain,.lsub{white-space:nowrap}@media(max-width:768px){.lsub{display:none}}</style>
+<style>
+:root{--navy:#fff;--steel:#e9edf2;--cold:#131b25;--amber:#85600f;--muted:#566271;--border:#d9dee4;--teal:#0f6e66;--purple:#5b3fb0;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--cold);line-height:1.7;}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 48px;border-bottom:.5px solid var(--border);position:sticky;top:0;z-index:100;background:var(--navy);}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.logo-icon{width:28px;height:28px;border:1.5px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;}
+.rring{position:absolute;border:1px solid var(--amber);border-radius:50%;opacity:0;animation:rp 2.4s ease-out infinite;}
+.rring:nth-child(1){width:28px;height:28px;animation-delay:0s;}
+.rring:nth-child(2){width:46px;height:46px;animation-delay:.8s;}
+.rring:nth-child(3){width:64px;height:64px;animation-delay:1.6s;}
+@keyframes rp{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.4)}}
+.ldot{width:6px;height:6px;background:var(--amber);border-radius:50%;z-index:1;}
+.ltext{display:flex;flex-direction:column;line-height:1;}
+.lmain{font-family:'Source Serif 4',serif;font-size:16px;font-weight:700;letter-spacing:.08em;color:var(--cold);text-transform:uppercase;}
+.lsub{font-size:8px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;margin-top:3px;}
+.nav-back{font-size:12px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:6px;}
+.nav-back:hover{color:var(--cold);}
+.hero-img{width:100%;max-width:860px;margin:0 auto;display:block;padding:32px 48px 0;}.hero-img img{width:100%;border-radius:10px;border:.5px solid var(--border);}
+.hero{padding:40px 48px 48px;max-width:860px;margin:0 auto;}
+.article-meta{display:flex;align-items:center;gap:14px;margin-bottom:24px;flex-wrap:wrap;}
+.meta-tag{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(232,160,32,.12);color:var(--amber);border:.5px solid rgba(232,160,32,.3);}
+.meta-sub{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(79,209,197,.1);color:var(--teal);border:.5px solid rgba(79,209,197,.3);}
+.meta-date,.meta-read{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;}
+.article-title{font-family:'Source Serif 4',serif;font-size:44px;font-weight:700;line-height:1.1;margin-bottom:16px;}
+.article-title em{font-style:italic;color:var(--amber);}
+.article-subtitle{font-size:18px;font-weight:300;color:var(--muted);line-height:1.7;max-width:640px;margin-bottom:32px;}
+.article-byline{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:.5px solid var(--border);border-bottom:.5px solid var(--border);}
+.byline-avatar{width:36px;height:36px;border-radius:50%;background:var(--steel);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--amber);flex-shrink:0;}
+.byline-name{font-size:13px;font-weight:500;color:var(--cold);}
+.byline-role{font-size:12px;color:var(--muted);}
+.carousel{max-width:860px;margin:0 auto;padding:0 48px 40px;}
+.carousel-wrap{width:100%;max-width:480px;margin:0 auto;}
+.carousel-frame{position:relative;border-radius:10px;overflow:hidden;border:.5px solid var(--border);background:var(--steel);width:100%;}
+.carousel-track{display:flex;flex-wrap:nowrap;width:500%;transition:transform .4s ease;will-change:transform;}
+.cslide{width:20%;flex-shrink:0;}
+.cslide img{width:100%;height:auto;display:block;}
+.carousel-nav{display:flex;justify-content:center;gap:8px;margin-top:14px;}
+.cdot{width:8px;height:8px;border-radius:50%;background:var(--border);border:none;cursor:pointer;transition:background .2s;}
+.cdot.active{background:var(--amber);}
+.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);border:.5px solid var(--border);color:var(--cold);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;}
+.carousel-arrow.prev{left:10px;}
+.carousel-arrow.next{right:10px;}
+.specs-grid{max-width:860px;margin:0 auto;padding:0 48px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.spec-card{background:#eef1f4;border-radius:10px;padding:20px;border:.5px solid rgba(138,155,176,.12);text-align:center;}
+.spec-label{font-size:10px;color:var(--amber);letter-spacing:.14em;font-weight:600;text-transform:uppercase;margin-bottom:8px;}
+.spec-val{font-family:'Source Serif 4',serif;font-size:22px;font-weight:700;color:var(--cold);line-height:1.1;}
+.spec-note{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.4;}
+.article-body{max-width:680px;margin:0 auto;padding:0 48px 64px;}
+.lang-toggle{display:flex;gap:4px;margin-bottom:40px;}
+.lt{font-size:11px;font-weight:500;padding:5px 14px;border-radius:20px;border:.5px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s;}
+.lt.active{background:var(--amber);color:var(--navy);border-color:var(--amber);}
+.lang-section{display:none;}
+.lang-section.active{display:block;}
+h2{font-family:'Source Serif 4',serif;font-size:26px;font-weight:600;color:var(--cold);margin:40px 0 16px;}
+p{font-size:16px;color:#26303b;margin-bottom:20px;line-height:1.85;}
+ul.policy-list{list-style:none;padding:0;margin:0 0 20px 0;}
+ul.policy-list li{font-size:16px;color:#26303b;line-height:1.85;margin-bottom:14px;padding-left:24px;position:relative;}
+ul.policy-list li::before{content:'—';position:absolute;left:0;color:var(--amber);font-weight:700;}
+ul.policy-list li strong{color:var(--cold);font-weight:600;}
+.pull-quote{border-left:3px solid var(--amber);padding:16px 24px;margin:32px 0;background:rgba(232,160,32,.06);border-radius:0 8px 8px 0;}
+.pull-quote p{font-family:'Source Serif 4',serif;font-size:20px;font-style:italic;color:var(--cold);margin:0;line-height:1.5;}
+.sources{max-width:680px;margin:0 auto;padding:32px 48px 48px;border-top:.5px solid var(--border);}
+.sources-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.sources p{font-size:12px;color:var(--muted);margin-bottom:6px;}
+footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.foot-brand{font-family:'Source Serif 4',serif;font-size:13px;font-weight:600;}
+.foot-txt{font-size:10px;color:var(--muted);}
+@media(max-width:768px){nav{padding:14px 20px;}.hero,.specs-grid,.article-body,.sources,.carousel,.hero-img{padding-left:20px;padding-right:20px;}.article-title{font-size:30px;}.specs-grid{grid-template-columns:1fr;}footer{padding:20px;}}
+</style>
+<link rel="stylesheet" href="assets/fb.css">
+</head><body class="pg" data-cat="cybersecurity">
+<header id="fbh"><div class="xw bar"><a class="brand" href="/sv/"><img src="/assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="true" lang="sv">SV</button></div><a class="ic" href="/sv/archive.html" aria-label="Sök"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg></a><button class="ic" id="mb" aria-label="Meny" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div><nav class="nav"><div class="xw"><ul><li><a href="/sv/archive.html#strategic-affairs">Geopolitik</a></li><li><a href="/sv/archive.html#defence-policy">Försvar</a></li><li><a href="/sv/archive.html#eastern-mediterranean">Östra Medelhavet</a></li><li><a href="/sv/archive.html#geo-economics">Energi och sjöfart</a></li><li><a href="/sv/archive.html#cybersecurity">Cybersäkerhet och infrastruktur</a></li><li><a href="/sv/archive.html#monitor">Strategic Monitor</a></li></ul><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="true" lang="sv">SV</button></div></div></nav></header>
+<div class="fb-top"><section class="hero">
+  <div class="article-meta">
+    <span class="meta-tag" id="h-cat" data-k="CYBERSECURITY">Cybersäkerhet</span>
+    <span class="meta-sub" id="h-sub">Ransomware · Kritisk infrastruktur</span>
+    <span class="meta-date" id="h-date">19 november 2026</span>
+    <span class="meta-read"><i class="ti ti-clock" style="font-size:13px"></i> <span id="h-read">7 min läsning</span></span>
+  </div>
+  <h1 class="article-title" id="h-title">Ransomware: när en cyberattack blir en <em>kris för den nationella säkerheten</em></h1>
+  <p class="article-subtitle" id="h-subtitle">Från sjukhus och myndigheter till kritisk infrastruktur har ransomware visat att en digital attack kan få följder långt utanför it-avdelningen. Det verkliga provet är inte om attacken kan stoppas – utan om verksamheten fortsätter när den lyckas.</p>
+  <div class="article-byline">
+    <div class="byline-avatar">NC</div>
+    <div><div class="byline-name" id="h-byname">Nikolaos Chouridis</div><div class="byline-role" id="h-byrole">Frontline Brief · Aten</div></div>
+  </div>
+</section><div class="fb-fig"><div class="hero-img"><img src="assets/ransomware-crisis-hero.jpg" alt="Hooded figure in front of a wall of monitors — ransomware threat"></div></div></div>
+
+<div class="carousel">
+  <div class="carousel-wrap">
+  <div class="carousel-frame">
+    <div class="carousel-track" id="ctrack" style="transform: translateX(-80%);">
+      <div class="cslide"><img src="assets/ransomware-crisis-poster-en.jpg" alt="Ransomware: When a Cyberattack Becomes a National-Security Crisis — English"></div>
+      <div class="cslide"><img src="assets/ransomware-crisis-poster-el.jpg" alt="Ransomware: Πώς μια κυβερνοεπίθεση εξελίσσεται σε κρίση εθνικής ασφάλειας — Ελληνικά"></div>
+      <div class="cslide"><img src="assets/ransomware-crisis-poster-fr.jpg" alt="Rançongiciels : quand une cyberattaque devient une crise de sécurité nationale — Français"></div>
+      <div class="cslide"><img src="assets/ransomware-crisis-poster-da.jpg" alt="Ransomware: Når et cyberangreb bliver en national sikkerhedskrise — Dansk"></div>
+      <div class="cslide"><img src="assets/ransomware-crisis-poster-sv.jpg" alt="Ransomware: När en cyberattack blir en kris för den nationella säkerheten — Svenska"></div>
+    </div>
+    <button class="carousel-arrow prev" onclick="cmove(-1)"><i class="ti ti-chevron-left"></i></button>
+    <button class="carousel-arrow next" onclick="cmove(1)"><i class="ti ti-chevron-right"></i></button>
+  </div>
+  </div>
+  <div class="carousel-nav">
+    <button class="cdot" onclick="cgo(0)"></button>
+    <button class="cdot" onclick="cgo(1)"></button>
+    <button class="cdot" onclick="cgo(2)"></button>
+    <button class="cdot" onclick="cgo(3)"></button>
+    <button class="cdot active" onclick="cgo(4)"></button>
+  </div>
+</div>
+
+<div class="specs-grid" id="h-specs">  <div class="spec-card"><div class="spec-label">NHS-enheter drabbade</div><div class="spec-val">34 %</div><div class="spec-note">Wannacry, maj 2017 · National Audit Office</div></div>
+  <div class="spec-card"><div class="spec-label">Inställda besök</div><div class="spec-val">19 000+</div><div class="spec-note">NHS-uppskattning · alla följder registrerades inte</div></div>
+  <div class="spec-card"><div class="spec-label">Change Healthcare</div><div class="spec-val">~190 milj.</div><div class="spec-note">personer vars data berördes · attacken feb. 2024</div></div>
+  <div class="spec-card"><div class="spec-label">Enisa 2026</div><div class="spec-val">8 257</div><div class="spec-note">incidenter i EU under 2025 · ransomware mest störande</div></div>
+  <div class="spec-card"><div class="spec-label">NIS2-rapportering</div><div class="spec-val">24 h</div><div class="spec-note">tidig varning · fullständig anmälan inom 72 h</div></div>
+  <div class="spec-card"><div class="spec-label">Grekland</div><div class="spec-val">Lag 5160</div><div class="spec-note">NIS2 införd · nov. 2024 · vården kritisk sektor</div></div></div>
+
+<div class="article-body">
+  
+  
+  
+  
+  
+  <div id="lang-sv" class="lang-section active" lang="sv">
+<p>Säger man "ransomware" tänker de flesta på en låst skärm och ett krav på betalning. I dag är verkligheten betydligt mer komplex. En attack inleds oftast med att någon obemärkt tar sig in i en organisations nätverk. Därefter följer stöld av känsliga uppgifter, kryptering av systemen och slutligen utpressning: betala, eller se de stulna filerna publiceras på nätet.</p>
+<p>Ändå är det inte tekniken som avgör. Det är följderna. Ett sjukhus som inte når sina journalsystem, en transportoperatör som tappar centrala tjänster, en myndighet som inte kan ta emot medborgarna – ingen av dem hanterar längre ett it-fel. De hanterar en verksamhetskris. Frågan är inte när datorerna är i gång igen, utan hur verksamheten ska hållas igång fram till dess.</p>
+<div class="pull-quote"><p>Frågan är inte bara hur datorerna ska återställas. Den är hur verksamheten ska fortsätta tills de är det.</p></div>
+<h2>Wannacry och den brittiska sjukvården</h2>
+<p>I maj 2017 slog den globala Wannacry-attacken hårt mot den brittiska sjukvården NHS. Enligt den brittiska riksrevisionen, National Audit Office, stördes minst 34 procent av NHS sjukhusorganisationer i England. Tusentals besök och operationer ställdes in, och i fem områden fick patienter som sökte akutvård hänvisas till andra sjukhus. NHS uppskattade att över 19 000 besök ställdes in – och medgav att alla följder aldrig registrerades.</p>
+<p>De brittiska utredningarna pekade på föråldrad eller opatchad programvara och incidentplaner som aldrig hade övats ordentligt. London och Washington tillskrev senare attacken Nordkorea – en påminnelse om att ett "kriminellt" verktyg kan bära en stats signatur. Wannacry var inte bara en teknisk händelse. Det var ett skarpt test av kontinuitetsplaneringen.</p>
+<h2>Change Healthcare: en leverantör, en hel sektor</h2>
+<p>Det andra exemplet kom från USA i februari 2024. En ransomwareattack mot Change Healthcare, ett företag som bär upp centrala funktioner i det amerikanska vårdsystemet, slog ut hanteringen av försäkringsärenden, betalningar och läkemedelsexpediering i hela landet. Det amerikanska hälsodepartementet bekräftade att patienternas tillgång till vård och receptbelagda läkemedel påverkades. Uppgifter om omkring 190 miljoner människor berördes till slut av intrånget.</p>
+<p>Det lärorika är att inget sjukhus behövde angripas för sig. Det räckte att slå ut en enda central teknikleverantör för att skicka chockvågor genom tusentals organisationer. Det är koncentrationsrisk i sin renaste form: när en stor del av en sektor vilar på samma leverantör blir leverantörens haveri hela sektorns haveri.</p>
+<h2>Europa bär på samma beroenden</h2>
+<p>Det här är inget särskilt brittiskt eller amerikanskt fenomen. Enisas Threat Landscape 2026, som kom i september och bygger på 8 257 incidenter registrerade i EU under 2025, drar samma slutsats. Överbelastningsattacker dominerar i antal, men EU:s cybersäkerhetsbyrå placerar den största kortsiktiga skadan hos ransomware och komprometterade leverantörer. Huvudslutsatsen är att det som präglar hotbilden i Europa inte är någon ny typ av attack, utan det nät av digitala beroenden som låter ett enda intrång sprida sig till många organisationer.</p>
+<p>EU:s svar är NIS2-direktivet. Det räknar vården till sektorerna med hög kritikalitet, utvidgar kraven till leverantörskedjan och kräver att betydande incidenter rapporteras till myndigheterna med en tidig varning inom 24 timmar och en fullständig anmälan inom 72. Grekland har infört direktivet genom lag 5160/2024. Det rättsliga ramverket finns på plats; det svåra är att bygga upp den operativa förmågan bakom det.</p>
+<h2>När blir en cyberattack en fråga för den nationella säkerheten?</h2>
+<p>Alla ransomwareincidenter hotar inte den nationella säkerheten. Gränsen passeras när följderna når statens kärnfunktioner, medborgarnas säkerhet, driften av samhällsviktig infrastruktur eller statens förmåga att hantera en bredare kris.</p>
+<p>Två faktorer avgör: hur länge avbrottet varar och om den drabbade tjänsten kan ersättas. Ett tillfälligt avbrott i en enskild organisation kan hanteras med interna rutiner. Om ett system som dussintals sjukhus är beroende av faller bort kan det däremot kräva samordning mellan myndigheter, tekniska team och krisledningsorgan. Allvaret avgörs alltså mindre av typen av skadlig kod än av vilka beroenden den träffar och vilka verkliga följder den får.</p>
+<div class="pull-quote"><p>Cybersäkerhet skyddar systemen. Cyberresiliens håller verksamheten i gång även när systemen har komprometterats.</p></div>
+<h2>Den viktigaste lärdomen: cyberresiliens</h2>
+<p>Ett effektivt skydd mot ransomware kräver att tekniska, organisatoriska och ledningsmässiga åtgärder samverkar. Regelbunden patchning, strikt behörighetsstyrning, segmenterade nätverk och säkra, frånkopplade säkerhetskopior utgör den tekniska grunden.</p>
+<p>Men ledningen behöver veta mer än så: vilka funktioner som är helt oumbärliga, hur länge var och en kan stå still och vilka reservrutiner som finns. Där går skillnaden mellan cybersäkerhet och cyberresiliens. Den första syftar till att skydda systemen. Den andra syftar till att hålla verksamheten i gång även när vissa system har brutits.</p>
+<h2>Slutsats</h2>
+<p>Wannacry och Change Healthcare visar att cyberattacker får omedelbara följder i den fysiska världen. Patienter, personal, företag och offentliga tjänster kan drabbas av incidenter som börjar i ett enda informationssystem.</p>
+<p>Det verkliga provet för säkerheten är inte bara om en organisation kan förhindra en attack, utan om den kan fullfölja sitt uppdrag när attacken lyckas. För stater och för dem som driver kritisk infrastruktur är cyberresiliens inte längre en it-fråga. Det är en nödvändig del av den strategiska planeringen.</p>
+  </div>
+</div>
+<div class="sources">
+  <div class="sources-title" id="h-sources">Källor</div>
+  <p>National Audit Office — Investigation: WannaCry cyber attack and the NHS (October 2017)</p>
+  <p>UK Parliament, Public Accounts Committee — Cyber-attack on the NHS (2018)</p>
+  <p>U.S. Department of Health and Human Services — Change Healthcare Cybersecurity Incident (2024)</p>
+  <p>American Hospital Association — Change Healthcare Cyberattack and Cyber Preparedness (2025)</p>
+  <p>ENISA — Threat Landscape 2026 (September 2026)</p>
+  <p>Directive (EU) 2022/2555 (NIS2) · Greek Law 5160/2024</p>
+</div>
+<section class="xw" id="fb-next"><div class="hd"><h2>Läs vidare</h2><a href="/sv/archive.html">Alla artiklar</a></div><div class="xg g3"><a class="xc" href="/sv/europe-2027-next-phase-hybrid-threats-strategic-outlook.html"><div class="pic"><img src="/assets/thumbs/hyb27-hero.jpg" alt="" loading="lazy"></div><span class="xk">Förklarat</span><h3>Europa 2027: Nästa fas av hybridhoten</h3><span class="xd">24 december 2026</span></a><a class="xc" href="/sv/real-estate-national-security-europe-strategic-challenge-lithuania-greece-border-areas-analysis.html"><div class="pic"><img src="/assets/thumbs/realsec-hero.jpg" alt="" loading="lazy"></div><span class="xk">Förklarat</span><h3>Fastigheter och nationell säkerhet: Europas framväxande strategiska utmaning</h3><span class="xd">24 december 2026</span></a><a class="xc" href="/sv/europe-defence-industry-under-threat-industrial-security-hybrid-threats-analysis.html"><div class="pic"><img src="/assets/thumbs/indsec-hero.jpg" alt="" loading="lazy"></div><span class="xk">Förklarat</span><h3>Europas försvarsindustri i skottlinjen: den nya utmaningen för industrisäkerheten</h3><span class="xd">22 december 2026 · Uppdaterad 24 december</span></a></div></section><footer id="fbf"><div class="xw"><b>Frontline Brief</b><a href="/sv/archive.html">Alla artiklar</a><a href="/sv/about.html">Om</a><a href="/sv/standards.html">Redaktionella principer</a><a href="/sv/strategic-monitor.html">Strategic Monitor</a><a href="/sv/strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. Oberoende analys av Nikolaos Chouridis. Utan koppling till någon regering.</small></div></footer>
+<script>let cIndex=0;function cgo(i){cIndex=i;document.getElementById('ctrack').style.transform='translateX(-'+(i*20)+'%)';document.querySelectorAll('.cdot').forEach((d,j)=>d.classList.toggle('active',j===i));}function cmove(dir){cIndex=(cIndex+dir+5)%5;cgo(cIndex);}</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;b5dc2ef468f04958957748a9eec060e4&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/home.js"></script><script src="assets/fb.js"></script>
+
+
+</body></html>

@@ -1,6 +1,6 @@
 """Rebuild the home page, the archive and the shared data from data/articles.json.
 To publish an article: add its page, put its entry in data/articles.json (newest first) and run: python3 tools/build.py"""
-import json,re,os,hashlib
+import json,re,os,hashlib,sys
 from PIL import Image
 from playwright.sync_api import sync_playwright
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
@@ -8,9 +8,10 @@ A=json.load(open(R+'data/articles.json'))
 A=[a for _,a in sorted(enumerate(A),key=lambda z:(-z[1]['n'],z[0]))]
 GUIDES=['montreux-convention-turkish-straits-explainer.html','territorial-waters-eez-continental-shelf-explainer.html','nato-article-5-article-4-explainer.html','what-is-grey-zone-warfare-explainer.html']
 CA=['strategic-affairs','defence-policy','eastern-mediterranean','geo-economics','cybersecurity']
+sys.path.insert(0,R+'tools');import langs
 LEAD=''  # slug of a fixed lead story, or empty for the newest
 for a in A:
-    assert os.path.exists(R+a['u']),a['u'];a['p']=''
+    assert os.path.exists(R+a['u']),a['u'];a['p']='';a['l']=langs.langs(open(R+a['u']).read(),a['u'])
 used=set(GUIDES);mon=next(a for a in A if a['k']=='MONITOR');used.add(mon['u'])
 def take(f,n):
     r=[a for a in A if a['u'] not in used and f(a)][:n];used.update(a['u'] for a in r);return r
@@ -23,7 +24,7 @@ for a in pics:
     w=1100 if a is lead else 640;a['p']=re.sub(r'.*/|\.\w+$','',a['g'])+('-l' if a is lead else '')+'.jpg'
     if not os.path.exists(R+'assets/thumbs/'+a['p']):
         im=Image.open(R+a['g']).convert('RGB');im.thumbnail((w,w));im.save(R+'assets/thumbs/'+a['p'],quality=82)
-S=lambda a:{k:a[k] for k in('u','k','c','p','t','d')}
+S=lambda a:{**{k:a[k] for k in('u','k','c','p','t','d')},**({'l':a['l']} if len(a['l'])<5 else {})}
 F=lambda a:{**S(a),'x':a['x']}
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 gu=[next(a for a in A if a['u']==u) for u in GUIDES]
@@ -42,3 +43,4 @@ with sync_playwright() as p:
         open(o,'w').write(t)
 open(R+'data/chrome.json','w').write(json.dumps({'h':h['#fbh'],'f':h['#fbf'],'v':V}))
 print('built',len(A),'articles; lead:',lead['u'],'version',V)
+langs.run()

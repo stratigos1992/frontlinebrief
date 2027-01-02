@@ -78,3 +78,5 @@ footer .so a{margin-right:20px}
 .pg .sources-title{font-size:16px;letter-spacing:0;text-transform:none;font-weight:600;color:var(--ink)}.pg .sources p{font-size:14px;line-height:1.5}.pg .sources a{color:#1f5c99!important}
 .pg .lang-section>p,.pg .lang-block>p,.pg .abody>p{margin-bottom:20px}.pg .lang-section>ul:not(.policy-list),.pg .lang-block>ul{padding-left:22px;margin-bottom:22px}.pg .lang-section>ul:not(.policy-list) li{margin-bottom:10px}.pg table{max-width:100%}.pg .related{font-size:16px}
 @media(max-width:780px){.fb-top{grid-template-columns:1fr;padding-block:24px 28px}.pg .lang-section>p,.pg .lang-section>ul li,.pg .lang-block>p,.pg .abody>p{font-size:18px}}
+.lang-btn{display:none!important}
+.pg h1{overflow-wrap:break-word;hyphens:auto}

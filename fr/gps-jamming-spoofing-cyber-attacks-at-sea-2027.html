@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr" data-pl="fr" data-ls="en el fr da sv"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/"><title>Quand le GPS ment : la guerre électronique en mer — Frontline Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="description" content="Brouillage en Baltique, leurrage autour d'Ormuz, rançongiciels dans les ports. La navigation par satellite n'est plus acquise. Évaluation des risques pour le …">
+<meta property="og:title" content="Quand le GPS ment : la guerre électronique en mer">
+<meta property="og:description" content="Brouillage en Baltique, leurrage autour d'Ormuz, rançongiciels dans les ports. La navigation par satellite n'est plus acquise. Évaluation des risques pour le …">
+<meta property="og:image" content="https://frontlinebrief.org/assets/gps-2027-hero.jpg">
+<meta property="og:url" content="https://frontlinebrief.org/fr/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://frontlinebrief.org/fr/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html"><meta property="og:locale" content="fr_FR"><!--hl--><link rel="alternate" hreflang="en" href="https://frontlinebrief.org/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html"><link rel="alternate" hreflang="el" href="https://frontlinebrief.org/el/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html"><link rel="alternate" hreflang="fr" href="https://frontlinebrief.org/fr/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html"><link rel="alternate" hreflang="da" href="https://frontlinebrief.org/da/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html"><link rel="alternate" hreflang="sv" href="https://frontlinebrief.org/sv/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html"><link rel="alternate" hreflang="x-default" href="https://frontlinebrief.org/gps-jamming-spoofing-cyber-attacks-at-sea-2027.html"><!--/hl-->
+<style>
+:root{--navy:#fff;--steel:#e9edf2;--cold:#131b25;--amber:#85600f;--muted:#566271;--border:#d9dee4;--teal:#0f6e66;--purple:#5b3fb0;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--cold);line-height:1.7;}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 48px;border-bottom:.5px solid var(--border);position:sticky;top:0;z-index:100;background:var(--navy);}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.logo-icon{width:28px;height:28px;border:1.5px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;}
+.rring{position:absolute;border:1px solid var(--amber);border-radius:50%;opacity:0;animation:rp 2.4s ease-out infinite;}
+.rring:nth-child(1){width:28px;height:28px;animation-delay:0s;}
+.rring:nth-child(2){width:46px;height:46px;animation-delay:.8s;}
+.rring:nth-child(3){width:64px;height:64px;animation-delay:1.6s;}
+@keyframes rp{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.4)}}
+.ldot{width:6px;height:6px;background:var(--amber);border-radius:50%;z-index:1;}
+.ltext{display:flex;flex-direction:column;line-height:1;}
+.lmain{font-family:'Source Serif 4',serif;font-size:16px;font-weight:700;letter-spacing:.08em;color:var(--cold);text-transform:uppercase;}
+.lsub{font-size:8px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;margin-top:3px;}
+.nav-back{font-size:12px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:6px;}
+.nav-back:hover{color:var(--cold);}
+.hero-img{width:100%;max-width:860px;margin:0 auto;display:block;padding:32px 48px 0;}.hero-img img{width:100%;border-radius:10px;border:.5px solid var(--border);}
+.hero{padding:40px 48px 48px;max-width:860px;margin:0 auto;}
+.article-meta{display:flex;align-items:center;gap:14px;margin-bottom:24px;flex-wrap:wrap;}
+.meta-tag{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(232,160,32,.12);color:var(--amber);border:.5px solid rgba(232,160,32,.3);}
+.meta-sub{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(79,209,197,.1);color:var(--teal);border:.5px solid rgba(79,209,197,.3);}
+.meta-date,.meta-read{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;}
+.article-title{font-family:'Source Serif 4',serif;font-size:44px;font-weight:700;line-height:1.1;margin-bottom:16px;}
+.article-title em{font-style:italic;color:var(--amber);}
+.article-subtitle{font-size:18px;font-weight:300;color:var(--muted);line-height:1.7;max-width:640px;margin-bottom:32px;}
+.article-byline{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:.5px solid var(--border);border-bottom:.5px solid var(--border);}
+.byline-avatar{width:36px;height:36px;border-radius:50%;background:var(--steel);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--amber);flex-shrink:0;}
+.byline-name{font-size:13px;font-weight:500;color:var(--cold);}
+.byline-role{font-size:12px;color:var(--muted);}
+.carousel{max-width:860px;margin:0 auto;padding:0 48px 40px;}
+.carousel-wrap{width:100%;max-width:480px;margin:0 auto;}
+.carousel-frame{position:relative;border-radius:10px;overflow:hidden;border:.5px solid var(--border);background:var(--steel);width:100%;}
+.carousel-track{display:flex;flex-wrap:nowrap;width:500%;transition:transform .4s ease;will-change:transform;}
+.cslide{width:20%;flex-shrink:0;}
+.cslide img{width:100%;height:auto;display:block;}
+.carousel-nav{display:flex;justify-content:center;gap:8px;margin-top:14px;}
+.cdot{width:8px;height:8px;border-radius:50%;background:var(--border);border:none;cursor:pointer;transition:background .2s;}
+.cdot.active{background:var(--amber);}
+.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);border:.5px solid var(--border);color:var(--cold);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;}
+.carousel-arrow.prev{left:10px;}
+.carousel-arrow.next{right:10px;}
+.specs-grid{max-width:860px;margin:0 auto;padding:0 48px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.spec-card{background:#eef1f4;border-radius:10px;padding:20px;border:.5px solid rgba(138,155,176,.12);text-align:center;}
+.spec-label{font-size:10px;color:var(--amber);letter-spacing:.14em;font-weight:600;text-transform:uppercase;margin-bottom:8px;}
+.spec-val{font-family:'Source Serif 4',serif;font-size:22px;font-weight:700;color:var(--cold);line-height:1.1;}
+.spec-note{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.4;}
+.article-body{max-width:680px;margin:0 auto;padding:0 48px 64px;}
+.lang-toggle{display:flex;gap:4px;margin-bottom:40px;}
+.lt{font-size:11px;font-weight:500;padding:5px 14px;border-radius:20px;border:.5px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s;}
+.lt.active{background:var(--amber);color:var(--navy);border-color:var(--amber);}
+.lang-section{display:none;}
+.lang-section.active{display:block;}
+h2{font-family:'Source Serif 4',serif;font-size:26px;font-weight:600;color:var(--cold);margin:40px 0 16px;}
+p{font-size:16px;color:#26303b;margin-bottom:20px;line-height:1.85;}
+ul.policy-list{list-style:none;padding:0;margin:0 0 20px 0;}
+ul.policy-list li{font-size:16px;color:#26303b;line-height:1.85;margin-bottom:14px;padding-left:24px;position:relative;}
+ul.policy-list li::before{content:'—';position:absolute;left:0;color:var(--amber);font-weight:700;}
+ul.policy-list li strong{color:var(--cold);font-weight:600;}
+.pull-quote{border-left:3px solid var(--amber);padding:16px 24px;margin:32px 0;background:rgba(232,160,32,.06);border-radius:0 8px 8px 0;}
+.pull-quote p{font-family:'Source Serif 4',serif;font-size:20px;font-style:italic;color:var(--cold);margin:0;line-height:1.5;}
+.sources{max-width:680px;margin:0 auto;padding:32px 48px 48px;border-top:.5px solid var(--border);}
+.sources-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.sources p{font-size:12px;color:var(--muted);margin-bottom:6px;}
+footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.foot-brand{font-family:'Source Serif 4',serif;font-size:13px;font-weight:600;}
+.foot-txt{font-size:10px;color:var(--muted);}
+@media(max-width:768px){nav{padding:14px 20px;}.hero,.specs-grid,.article-body,.sources,.carousel,.hero-img{padding-left:20px;padding-right:20px;}.article-title{font-size:30px;}.specs-grid{grid-template-columns:1fr;}footer{padding:20px;}}
+</style>
+<link rel="stylesheet" href="assets/fb.css">
+</head><body class="pg" data-cat="cybersecurity">
+<header id="fbh"><div class="xw bar"><a class="brand" href="/fr/"><img src="/assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="true" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div><a class="ic" href="/fr/archive.html" aria-label="Rechercher"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg></a><button class="ic" id="mb" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div><nav class="nav"><div class="xw"><ul><li><a href="/fr/archive.html#strategic-affairs">Géopolitique</a></li><li><a href="/fr/archive.html#defence-policy">Défense</a></li><li><a href="/fr/archive.html#eastern-mediterranean">Méditerranée orientale</a></li><li><a href="/fr/archive.html#geo-economics">Énergie et transport maritime</a></li><li><a href="/fr/archive.html#cybersecurity">Cybersécurité et infrastructures</a></li><li><a href="/fr/archive.html#monitor">Strategic Monitor</a></li></ul><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="true" lang="fr">FR</button><button data-l="da" aria-pressed="false" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div></div></nav></header>
+<div class="fb-top"><section class="hero">
+  <div class="article-meta">
+    <span class="meta-tag" id="h-cat" data-k="CYBERSECURITY">Cybersécurité</span>
+    <span class="meta-sub" id="h-sub">Brouillage GPS · Leurrage · Cyber-risque maritime</span>
+    <span class="meta-date" id="h-date">1er décembre 2026</span>
+    <span class="meta-read"><i class="ti ti-clock" style="font-size:13px"></i> <span id="h-read">8 min de lecture</span></span>
+  </div>
+  <h1 class="article-title" id="h-title">Quand le GPS ment : <em>la guerre électronique en mer</em></h1>
+  <p class="article-subtitle" id="h-subtitle">Brouillage en Baltique, leurrage autour d'Ormuz, rançongiciels dans les ports. La navigation par satellite n'est plus acquise. Évaluation des risques pour le transport maritime en 2027 — et ce que cela signifie pour la flotte grecque.</p>
+  <div class="article-byline">
+    <div class="byline-avatar">NC</div>
+    <div><div class="byline-name" id="h-byname">Nikolaos Chouridis</div><div class="byline-role" id="h-byrole">Frontline Brief · Athènes</div></div>
+  </div>
+</section><div class="fb-fig"><div class="hero-img"><img src="assets/gps-2027-hero.jpg" alt="AI illustration of a ship's officer on the bridge at night, watching a distorted GPS track and red warning alerts"></div><p class="fb-cap" id="h-cap">Illustration générée par IA.</p></div></div>
+
+<div class="carousel">
+  <div class="carousel-wrap">
+  <div class="carousel-frame">
+    <div class="carousel-track" id="ctrack" style="transform: translateX(-40%);">
+      <div class="cslide"><img src="assets/gps-2027-poster-en.jpg" alt="When GPS Lies: Electronic Warfare at Sea — English"></div>
+      <div class="cslide"><img src="assets/gps-2027-poster-el.jpg" alt="Όταν το GPS λέει ψέματα: Ο ηλεκτρονικός πόλεμος στη θάλασσα — Ελληνικά"></div>
+      <div class="cslide"><img src="assets/gps-2027-poster-fr.jpg" alt="Quand le GPS ment : la guerre électronique en mer — Français"></div>
+      <div class="cslide"><img src="assets/gps-2027-poster-da.jpg" alt="Når GPS lyver: Elektronisk krigsførelse til søs — Dansk"></div>
+      <div class="cslide"><img src="assets/gps-2027-poster-sv.jpg" alt="När GPS ljuger: Elektronisk krigföring till sjöss — Svenska"></div>
+    </div>
+    <button class="carousel-arrow prev" onclick="cmove(-1)"><i class="ti ti-chevron-left"></i></button>
+    <button class="carousel-arrow next" onclick="cmove(1)"><i class="ti ti-chevron-right"></i></button>
+  </div>
+  </div>
+  <div class="carousel-nav">
+    <button class="cdot" onclick="cgo(0)"></button>
+    <button class="cdot" onclick="cgo(1)"></button>
+    <button class="cdot active" onclick="cgo(2)"></button>
+    <button class="cdot" onclick="cgo(3)"></button>
+    <button class="cdot" onclick="cgo(4)"></button>
+  </div>
+</div>
+
+<div class="specs-grid" id="h-specs">  <div class="spec-card"><div class="spec-label">Navires touchés par des interférences</div><div class="spec-val">1 100+</div><div class="spec-note">en 24 h, Golfe, au début de la guerre</div></div>
+  <div class="spec-card"><div class="spec-label">Incidents d'interférence, T1 2026</div><div class="spec-val">~1 M</div><div class="spec-note">région du Golfe (Windward)</div></div>
+  <div class="spec-card"><div class="spec-label">États alertant sur le GNSS</div><div class="spec-val">14</div><div class="spec-note">lettre commune, 26 janvier 2026</div></div>
+  <div class="spec-card"><div class="spec-label">Vols perturbés, 9 nov. 2026</div><div class="spec-val">~140</div><div class="spec-note">brouillage lié à une corvette russe</div></div>
+  <div class="spec-card"><div class="spec-label">Entreprises sur une liste d'extorsion</div><div class="spec-val">38</div><div class="spec-note">maritime, ports, logistique, 18 pays</div></div>
+  <div class="spec-card"><div class="spec-label">Coût moyen d'un rançongiciel</div><div class="spec-val">10 M$+</div><div class="spec-note">par incident maritime (Cydome)</div></div></div>
+
+<div class="article-body">
+  
+  
+  
+  <div id="lang-fr" class="lang-section active" lang="fr"><h2>Principales évaluations</h2><ol><li style="margin:8px 0">Les interférences avec la navigation par satellite ne sont plus un phénomène rare. En Baltique, dans le Golfe et en Méditerranée orientale, elles sont devenues une condition quotidienne, et chaque traversée est planifiée en supposant que le GPS peut tomber en panne ou donner une fausse position.</li><li style="margin:8px 0">Le plus grand danger n'est pas le brouillage, que les équipages remarquent, mais le leurrage (spoofing) : de faux signaux qui « déplacent » le navire à l'écran sans que personne ne s'en aperçoive. Autour d'Ormuz, des navires sont apparus sur des aéroports et une centrale nucléaire, et l'AIS a cessé d'offrir une image fiable de la mer.</li><li style="margin:8px 0">Parallèlement, les cyberattaques passent des bureaux aux ports et aux navires : rançongiciels contre des autorités portuaires et des terminaux, extorsion à partir de données volées à des armateurs. Le risque n'est plus seulement financier mais opérationnel.</li><li style="margin:8px 0">Nous jugeons quasi certain (&gt;90 %) que les interférences GNSS se poursuivront dans toutes ces régions en 2027, et probable (65–90 %) qu'au moins un accident maritime grave ou un échouement soit publiquement lié au leurrage. Degré de confiance : moyen.</li></ol>
+<h2>1. La situation</h2><p>En Baltique, les interférences se concentrent autour de Kaliningrad et du golfe de Finlande, mais elles s'étendent. Le 26 janvier 2026, quatorze États côtiers européens, de l'Islande et du Royaume-Uni à la Finlande et à la Pologne, ont signé une lettre commune avertissant que ces interférences dégradent la sécurité de la navigation internationale. En mai, les garde-côtes finlandais ont signalé du brouillage jusqu'aux îles Åland, et en juillet le Danemark a enregistré un record de coupures par leur nombre et leur durée ; des navires sont restés sans signal pendant une journée entière. Le 9 novembre, un brouillage attribué à une corvette russe escortant des cargos en mer du Nord a perturbé environ 140 vols.</p><p>Dans le Golfe, la guerre avec l'Iran a démultiplié le problème. Dans les 24 heures suivant son déclenchement, plus de 1 100 navires ont subi des interférences GPS et AIS, avec des positions les plaçant sur des aéroports, une centrale nucléaire ou la terre ferme. Environ 150 navires ont été immobilisés près du détroit. Au premier trimestre 2026, près d'un million d'incidents d'interférence ont été recensés. Dans le même temps, de nombreux navires naviguent « dans l'ombre » ou changent leur identité AIS pour ne pas devenir des cibles ; lors d'un comptage en avril, seul un quart des navires au large de Bandar Abbas émettaient.</p><p>En Méditerranée orientale, les interférences près d'Israël, du Liban et de Chypre touchent navires et vols depuis 2023 et sont devenues une caractéristique permanente de la région, tout près des routes grecques vers le Moyen-Orient.</p><p>Dans le cyberespace, 2026 a vu des attaques par rançongiciel contre une autorité portuaire de l'Adriatique, des terminaux et des ports américains, stoppant la manutention. En octobre, un groupe d'extorsion a publié une liste de 38 entreprises maritimes, portuaires et logistiques dans 18 pays, menaçant de divulguer leurs données. Selon les analystes, un incident de rançongiciel coûte en moyenne plus de 10 millions de dollars dans le transport maritime.</p>
+<div class="pull-quote"><p>Quand le GPS ment, les navires s'arrêtent. — Kpler</p></div>
+<h2>2. Les moteurs du risque</h2><p><strong>Coût faible, aucune responsabilité.</strong> Le matériel de brouillage est bon marché, mobile et difficile à localiser. Pour un État, les interférences protègent des sites militaires contre les drones et les missiles ; pour le transport maritime, ce sont des dommages « collatéraux » que personne n'assume.</p><p><strong>Le leurrage est plus insidieux.</strong> Il ne coupe pas seulement le signal ; il donne une fausse position convaincante. Une passerelle qui fait aveuglément confiance à l'ECDIS peut dévier de sa route, s'échouer ou entrer dans une zone interdite, avec un risque de sanctions.</p><p><strong>Navires connectés, systèmes anciens.</strong> Les navires modernes relient navigation, propulsion et communications à Internet. Les nouvelles règles de l'IACS sur la cyber-résilience (UR E26/E27) s'appliquent aux navires commandés depuis 2024, mais la flotte existante n'est que partiellement couverte. Les ports, infrastructures critiques, relèvent de la directive européenne NIS2.</p><p><strong>Défense : simple mais inégale.</strong> Les solutions existent : formation à la navigation sans GPS (radar, relèvements visuels, centrales inertielles), récepteurs résistants aux interférences, séparation des réseaux IT/OT, authentification multifacteur. Mais leur mise en œuvre est inégale, surtout dans les petites entreprises.</p>
+<h2>3. Ce que cela signifie pour l'Europe et la Grèce</h2><div style="overflow-x:auto;margin:16px 0 24px"><table style="width:100%;border-collapse:collapse"><tbody><tr><th style="text-align:left;padding:8px 10px;background:#0D1B2A;color:#fff;font-size:13px">Exposition</th><th style="text-align:left;padding:8px 10px;background:#0D1B2A;color:#fff;font-size:13px">Impact principal</th></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Sécurité de la navigation</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Risque accru de collision, d'échouement et d'erreur de route dans les détroits fréquentés (Baltique, Ormuz, Méditerranée orientale).</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Marine marchande grecque</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">La plus grande flotte marchande d'Europe opère dans toutes les zones à haut risque ; les bureaux de gestion du Pirée sont aussi des cibles de cyberattaques.</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Conformité</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">De fausses positions AIS peuvent montrer un navire dans des eaux sous sanctions ; les entreprises doivent pouvoir prouver leur route réelle.</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Ports et logistique</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Un rançongiciel sur le système d'un terminal peut stopper la manutention pendant des jours ; les retards se propagent à toute la chaîne.</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Assurance</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Les assureurs exigent davantage de preuves de cybersécurité ; les exclusions cyber dans les polices se durcissent.</td></tr></tbody></table></div>
+<h2>4. Évaluation des risques, 6–12 prochains mois</h2><p style="font-size:13px;opacity:.75"><em>Probabilité : 1 très improbable – 5 quasi certain. Impact : 1 négligeable – 5 critique.</em></p><div style="overflow-x:auto;margin:16px 0 24px"><table style="width:100%;border-collapse:collapse"><tbody><tr><th style="text-align:left;padding:8px 10px;background:#0D1B2A;color:#fff;font-size:13px">Risque</th><th style="text-align:left;padding:8px 10px;background:#0D1B2A;color:#fff;font-size:13px">Probabilité</th><th style="text-align:left;padding:8px 10px;background:#0D1B2A;color:#fff;font-size:13px">Impact</th></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Interférences GNSS persistantes en Baltique, dans le Golfe et en Méditerranée orientale</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">5</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">3</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Accident maritime grave publiquement lié au leurrage</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">4</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">4</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Rançongiciel paralysant un grand port européen pendant des jours</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">3</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">4</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Fuite de données chez un armateur grec après une cyberattaque</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">3</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">3</td></tr><tr><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">Extension des interférences aux eaux grecques ou à la mer Égée</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">2</td><td style="padding:8px 10px;border-bottom:1px solid rgba(128,128,128,.25);font-size:14px;vertical-align:top">4</td></tr></tbody></table></div>
+<h2>5. Trois scénarios pour 2027</h2><p><strong>Nouvelle normalité (le plus probable).</strong> Les interférences restent quotidiennes dans les zones connues ; les entreprises s'adaptent par la formation et les procédures ; les cyberattaques coûtent cher sans paralyser le système.</p><p><strong>Incident majeur (moins probable).</strong> Un accident grave dû au leurrage, ou une attaque paralysant un grand port, entraîne des mesures d'urgence, de nouvelles règles de l'OMI et une hausse des primes.</p><p><strong>Endiguement (le moins probable).</strong> Une désescalade diplomatique dans le Golfe et des sanctions plus sévères contre les brouilleurs réduisent les incidents sans les éliminer.</p>
+<h2>6. Signaux à surveiller</h2><ul><li style="margin:6px 0">Cartes d'interférences (p. ex. GPSJam) et avis des garde-côtes en Baltique et dans le Golfe.</li><li style="margin:6px 0">Rapports de l'UKMTO et du JMIC sur les interférences GNSS dans le Golfe et en mer Rouge.</li><li style="margin:6px 0">Accidents maritimes et rapports d'enquête mentionnant le leurrage.</li><li style="margin:6px 0">Attaques par rançongiciel contre des ports et des armateurs, notamment en Europe.</li><li style="margin:6px 0">Décisions de l'OMI et de l'UE sur la navigation résiliente et la cybersécurité.</li><li style="margin:6px 0">Signalements d'interférences en Méditerranée orientale et en mer Égée.</li></ul>
+<h2>Conclusion</h2><p>Pendant des décennies, le transport maritime a tenu le GPS pour acquis. Cette époque est révolue. En 2027, les entreprises les plus résilientes ne seront pas celles qui disposent de la technologie la plus avancée, mais celles capables de naviguer, de charger et de prouver où elles se trouvent même lorsque leurs systèmes numériques mentent. Pour la Grèce, première flotte marchande d'Europe, la formation des équipages et la cybersécurité des bureaux du Pirée relèvent désormais de la compétitivité, et pas seulement de la sécurité.</p><p><strong>Méthodologie.</strong> Les évaluations de probabilité sont des jugements analytiques de Frontline Brief fondés sur des sources ouvertes, la fréquence historique des incidents et les tendances actuelles. Elles suivent l'échelle de probabilité utilisée en analyse du renseignement (improbable 10–35 %, incertain 35–65 %, probable 65–90 %) et ne constituent pas un modèle statistique. Les scénarios sont classés par probabilité relative, sans pourcentages précis.</p><p><em>Cette analyse repose exclusivement sur des sources ouvertes et ne constitue pas un conseil juridique, d'assurance ou d'investissement.</em></p>  </div>
+  
+  
+</div>
+<div class="sources">
+  <div class="sources-title" id="h-sources">Sources</div>
+  <p>GPS World — 14 European states issue joint warning on GNSS interference (26 January 2026)</p>
+  <p>Decorum Maritime — GPS jamming in the Baltic: what ships are facing in 2026</p>
+  <p>Yle, via USM — Finnish Coast Guard on increased jamming in the Archipelago and Åland Seas (26 May 2026)</p>
+  <p>DR, via Militarnyi — Denmark reports record GPS disruptions in the Baltic (10 August 2026)</p>
+  <p>The i Paper, via Militarnyi — Jamming linked to Russian ship disrupted 140 flights (24 November 2026)</p>
+  <p>Windward — GPS jamming disrupts 1,100 ships in the Middle East Gulf (1 March 2026)</p>
+  <p>Scientific American — GPS spoofing is scrambling ships in the Strait of Hormuz (2026)</p>
+  <p>Fortune — The Strait of Hormuz is a data problem, not just a military one (30 April 2026)</p>
+  <p>France 24 — Surge in GPS interference around the Strait of Hormuz (6 March 2026)</p>
+  <p>The Digital Ship / Resecurity — Ransomware attack on the Adriatic Port Authority (16 June 2026)</p>
+  <p>WarBrief Live / Financial Ports — n0n extortion against 38 maritime firms (October 2026)</p>
+  <p>Cydome — Maritime cyber trends 2026</p>
+</div>
+<section class="xw" id="fb-next"><div class="hd"><h2>À lire ensuite</h2><a href="/fr/archive.html">Tous les articles</a></div><div class="xg g3"><a class="xc" href="/fr/europe-2027-next-phase-hybrid-threats-strategic-outlook.html"><div class="pic"><img src="/assets/thumbs/hyb27-hero.jpg" alt="" loading="lazy"></div><span class="xk">Décryptage</span><h3>Europe 2027 : la prochaine phase des menaces hybrides</h3><span class="xd">24 décembre 2026</span></a><a class="xc" href="/fr/real-estate-national-security-europe-strategic-challenge-lithuania-greece-border-areas-analysis.html"><div class="pic"><img src="/assets/thumbs/realsec-hero.jpg" alt="" loading="lazy"></div><span class="xk">Décryptage</span><h3>Immobilier et sécurité nationale : le défi stratégique émergent de l'Europe</h3><span class="xd">24 décembre 2026</span></a><a class="xc" href="/fr/europe-defence-industry-under-threat-industrial-security-hybrid-threats-analysis.html"><div class="pic"><img src="/assets/thumbs/indsec-hero.jpg" alt="" loading="lazy"></div><span class="xk">Décryptage</span><h3>L'industrie de défense européenne dans le viseur : le nouveau défi de la sécurité industrielle</h3><span class="xd">22 décembre 2026 · Mis à jour le 24 décembre</span></a></div></section><footer id="fbf"><div class="xw"><b>Frontline Brief</b><a href="/fr/archive.html">Tous les articles</a><a href="/fr/about.html">À propos</a><a href="/fr/standards.html">Principes éditoriaux</a><a href="/fr/strategic-monitor.html">Strategic Monitor</a><a href="/fr/strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. Analyse indépendante de Nikolaos Chouridis. Sans affiliation gouvernementale.</small></div></footer>
+<script>let cIndex=0;function cgo(i){cIndex=i;document.getElementById('ctrack').style.transform='translateX(-'+(i*20)+'%)';document.querySelectorAll('.cdot').forEach((d,j)=>d.classList.toggle('active',j===i));}function cmove(dir){cIndex=(cIndex+dir+5)%5;cgo(cIndex);}</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;b5dc2ef468f04958957748a9eec060e4&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/home.js"></script><script src="assets/fb.js"></script>
+
+
+</body></html>

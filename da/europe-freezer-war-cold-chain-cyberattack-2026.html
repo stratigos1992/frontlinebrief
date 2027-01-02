@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="da" data-pl="da" data-ls="en el fr da sv"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/"><title>Europas fryserkrig: Hackere rammer kølekæden – og Grækenland er udsat — Frontline Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<style>
+:root{--navy:#fff;--steel:#e9edf2;--cold:#131b25;--amber:#85600f;--muted:#566271;--border:#d9dee4;--teal:#0f6e66;--purple:#5b3fb0;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--navy);color:var(--cold);line-height:1.7;}
+nav{display:flex;align-items:center;justify-content:space-between;padding:16px 48px;border-bottom:.5px solid var(--border);position:sticky;top:0;z-index:100;background:var(--navy);}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;}
+.logo-icon{width:28px;height:28px;border:1.5px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;}
+.rring{position:absolute;border:1px solid var(--amber);border-radius:50%;opacity:0;animation:rp 2.4s ease-out infinite;}
+.rring:nth-child(1){width:28px;height:28px;animation-delay:0s;}
+.rring:nth-child(2){width:46px;height:46px;animation-delay:.8s;}
+.rring:nth-child(3){width:64px;height:64px;animation-delay:1.6s;}
+@keyframes rp{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.4)}}
+.ldot{width:6px;height:6px;background:var(--amber);border-radius:50%;z-index:1;}
+.ltext{display:flex;flex-direction:column;line-height:1;}
+.lmain{font-family:'Source Serif 4',serif;font-size:16px;font-weight:700;letter-spacing:.08em;color:var(--cold);text-transform:uppercase;}
+.lsub{font-size:8px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;margin-top:3px;}
+.nav-back{font-size:12px;color:var(--muted);text-decoration:none;display:flex;align-items:center;gap:6px;}
+.nav-back:hover{color:var(--cold);}
+.hero-img{width:100%;max-width:860px;margin:0 auto;display:block;padding:32px 48px 0;}.hero-img img{width:100%;border-radius:10px;border:.5px solid var(--border);}
+.hero{padding:40px 48px 48px;max-width:860px;margin:0 auto;}
+.article-meta{display:flex;align-items:center;gap:14px;margin-bottom:24px;flex-wrap:wrap;}
+.meta-tag{font-size:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(232,160,32,.12);color:var(--amber);border:.5px solid rgba(232,160,32,.3);}
+.meta-sub{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:20px;background:rgba(79,209,197,.1);color:var(--teal);border:.5px solid rgba(79,209,197,.3);}
+.meta-date,.meta-read{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:4px;}
+.article-title{font-family:'Source Serif 4',serif;font-size:44px;font-weight:700;line-height:1.1;margin-bottom:16px;}
+.article-title em{font-style:italic;color:var(--amber);}
+.article-subtitle{font-size:18px;font-weight:300;color:var(--muted);line-height:1.7;max-width:640px;margin-bottom:32px;}
+.article-byline{display:flex;align-items:center;gap:12px;padding:16px 0;border-top:.5px solid var(--border);border-bottom:.5px solid var(--border);}
+.byline-avatar{width:36px;height:36px;border-radius:50%;background:var(--steel);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:var(--amber);flex-shrink:0;}
+.byline-name{font-size:13px;font-weight:500;color:var(--cold);}
+.byline-role{font-size:12px;color:var(--muted);}
+.carousel{max-width:860px;margin:0 auto;padding:0 48px 40px;}
+.carousel-wrap{width:100%;max-width:480px;margin:0 auto;}
+.carousel-frame{position:relative;border-radius:10px;overflow:hidden;border:.5px solid var(--border);background:var(--steel);width:100%;}
+.carousel-track{display:flex;flex-wrap:nowrap;width:200%;transition:transform .4s ease;will-change:transform;}
+.cslide{width:50%;flex-shrink:0;}
+.cslide img{width:100%;height:auto;display:block;}
+.carousel-nav{display:flex;justify-content:center;gap:8px;margin-top:14px;}
+.cdot{width:8px;height:8px;border-radius:50%;background:var(--border);border:none;cursor:pointer;transition:background .2s;}
+.cdot.active{background:var(--amber);}
+.carousel-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);border:.5px solid var(--border);color:var(--cold);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;}
+.carousel-arrow.prev{left:10px;}
+.carousel-arrow.next{right:10px;}
+.specs-grid{max-width:860px;margin:0 auto;padding:0 48px 40px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.spec-card{background:#eef1f4;border-radius:10px;padding:20px;border:.5px solid rgba(138,155,176,.12);text-align:center;}
+.spec-label{font-size:10px;color:var(--amber);letter-spacing:.14em;font-weight:600;text-transform:uppercase;margin-bottom:8px;}
+.spec-val{font-family:'Source Serif 4',serif;font-size:22px;font-weight:700;color:var(--cold);line-height:1.1;}
+.spec-note{font-size:11px;color:var(--muted);margin-top:6px;line-height:1.4;}
+.article-body{max-width:680px;margin:0 auto;padding:0 48px 64px;}
+.lang-toggle{display:flex;gap:4px;margin-bottom:40px;}
+.lt{font-size:11px;font-weight:500;padding:5px 14px;border-radius:20px;border:.5px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;transition:all .2s;}
+.lt.active{background:var(--amber);color:var(--navy);border-color:var(--amber);}
+.lang-section{display:none;}
+.lang-section.active{display:block;}
+h2{font-family:'Source Serif 4',serif;font-size:26px;font-weight:600;color:var(--cold);margin:40px 0 16px;}
+p{font-size:16px;color:#26303b;margin-bottom:20px;line-height:1.85;}
+ul.policy-list{list-style:none;padding:0;margin:0 0 20px 0;}
+ul.policy-list li{font-size:16px;color:#26303b;line-height:1.85;margin-bottom:14px;padding-left:24px;position:relative;}
+ul.policy-list li::before{content:'—';position:absolute;left:0;color:var(--amber);font-weight:700;}
+ul.policy-list li strong{color:var(--cold);font-weight:600;}
+.pull-quote{border-left:3px solid var(--amber);padding:16px 24px;margin:32px 0;background:rgba(232,160,32,.06);border-radius:0 8px 8px 0;}
+.pull-quote p{font-family:'Source Serif 4',serif;font-size:20px;font-style:italic;color:var(--cold);margin:0;line-height:1.5;}
+.sources{max-width:680px;margin:0 auto;padding:32px 48px 48px;border-top:.5px solid var(--border);}
+.sources-title{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;}
+.sources p{font-size:12px;color:var(--muted);margin-bottom:6px;}
+footer{padding:24px 48px;border-top:.5px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+.foot-brand{font-family:'Source Serif 4',serif;font-size:13px;font-weight:600;}
+.foot-txt{font-size:10px;color:var(--muted);}
+@media(max-width:768px){nav{padding:14px 20px;}.hero,.specs-grid,.article-body,.sources,.carousel,.hero-img{padding-left:20px;padding-right:20px;}.article-title{font-size:30px;}.specs-grid{grid-template-columns:1fr;}footer{padding:20px;}}
+</style>
+<link rel="canonical" href="https://frontlinebrief.org/da/europe-freezer-war-cold-chain-cyberattack-2026.html"><meta property="og:locale" content="da_DK"><!--hl--><link rel="alternate" hreflang="en" href="https://frontlinebrief.org/europe-freezer-war-cold-chain-cyberattack-2026.html"><link rel="alternate" hreflang="el" href="https://frontlinebrief.org/el/europe-freezer-war-cold-chain-cyberattack-2026.html"><link rel="alternate" hreflang="fr" href="https://frontlinebrief.org/fr/europe-freezer-war-cold-chain-cyberattack-2026.html"><link rel="alternate" hreflang="da" href="https://frontlinebrief.org/da/europe-freezer-war-cold-chain-cyberattack-2026.html"><link rel="alternate" hreflang="sv" href="https://frontlinebrief.org/sv/europe-freezer-war-cold-chain-cyberattack-2026.html"><link rel="alternate" hreflang="x-default" href="https://frontlinebrief.org/europe-freezer-war-cold-chain-cyberattack-2026.html"><!--/hl-->
+<meta property="og:title" content="Europas fryserkrig: Hackere rammer kølekæden – og Grækenland er udsat">
+<meta property="og:description" content="En bølge af cyberangreb på supermarkeders køling har ramt mindst elleve europæiske lande. Ingen har taget ansvaret, og gerningsmændene kan være amatører. Det …">
+<meta property="og:image" content="https://frontlinebrief.org/assets/freezer-war-hero.jpg">
+<meta property="og:url" content="https://frontlinebrief.org/da/europe-freezer-war-cold-chain-cyberattack-2026.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style id="fb-brand">.lmain,.lsub{white-space:nowrap}@media(max-width:768px){.lsub{display:none}}</style>
+<link rel="stylesheet" href="assets/fb.css"></head>
+
+<body class="pg" data-cat="cybersecurity">
+<header id="fbh"><div class="xw bar"><a class="brand" href="/da/"><img src="/assets/logo-fb-light.png" alt=""><b>FRONTLINE BRIEF</b></a><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="true" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div><a class="ic" href="/da/archive.html" aria-label="Søg"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg></a><button class="ic" id="mb" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button></div><nav class="nav"><div class="xw"><ul><li><a href="/da/archive.html#strategic-affairs">Geopolitik</a></li><li><a href="/da/archive.html#defence-policy">Forsvar</a></li><li><a href="/da/archive.html#eastern-mediterranean">Det østlige Middelhav</a></li><li><a href="/da/archive.html#geo-economics">Energi og skibsfart</a></li><li><a href="/da/archive.html#cybersecurity">Cybersikkerhed og infrastruktur</a></li><li><a href="/da/archive.html#monitor">Strategic Monitor</a></li></ul><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="false" lang="en">EN</button><button data-l="el" aria-pressed="false" lang="el">ΕΛ</button><button data-l="fr" aria-pressed="false" lang="fr">FR</button><button data-l="da" aria-pressed="true" lang="da">DA</button><button data-l="sv" aria-pressed="false" lang="sv">SV</button></div></div></nav></header>
+<div class="fb-top"><section class="hero">
+  <div class="article-meta">
+    <span class="meta-tag" id="h81-cat" data-k="CYBERSECURITY">Cybersikkerhed</span>
+    <span class="meta-sub">Cybersecurity · Cold Chain</span>
+    <span class="meta-date" id="h81-date">15. november 2026</span>
+    <span class="meta-read"><i class="ti ti-clock" style="font-size:13px"></i> 6 min read</span>
+  </div>
+  <h1 class="article-title" id="h81-title">Europas fryserkrig: Hackere rammer kølekæden – og Grækenland er udsat</h1>
+  <p class="article-subtitle" id="h81-sub">En bølge af cyberangreb på supermarkeders køling har ramt mindst elleve europæiske lande. Ingen har taget ansvaret, og gerningsmændene kan være amatører. Det er netop problemet. Over 300 eksponerede styringer i Grækenland.</p>
+  <div class="article-byline">
+    <div class="byline-avatar">NC</div>
+    <div><div class="byline-name">Nikolaos Chouridis</div><div class="byline-role">Independent Analyst</div></div>
+  </div>
+</section><div class="fb-fig"><div class="hero-img"><img src="assets/freezer-war-hero.jpg" alt="Cyberattack on European supermarket cold chain refrigeration systems"></div></div></div>
+
+<div class="carousel">
+  <div class="carousel-wrap">
+  <div class="carousel-frame">
+    <div class="carousel-track" id="ctrack">
+      <div class="cslide"><img src="assets/freezer-war-en.jpg" alt="Freezer War Cold Chain — English"></div>
+      <div class="cslide"><img src="assets/freezer-war-el.jpg" alt="Freezer War Cold Chain — Ελληνικά"></div>
+    </div>
+    <button class="carousel-arrow prev" onclick="cmove(-1)"><i class="ti ti-chevron-left"></i></button>
+    <button class="carousel-arrow next" onclick="cmove(1)"><i class="ti ti-chevron-right"></i></button>
+  </div>
+  </div>
+  <div class="carousel-nav">
+    <button class="cdot active" onclick="cgo(0)"></button>
+    <button class="cdot" onclick="cgo(1)"></button>
+  </div>
+</div>
+
+<div class="specs-grid">
+  <div class="spec-card">
+    <div class="spec-label">Countries Hit</div>
+    <div class="spec-val">11+</div>
+    <div class="spec-note">France · Belgium · Sweden · Netherlands · Germany · Romania · UK and more</div>
+  </div>
+  <div class="spec-card">
+    <div class="spec-label">Exposed in Greece</div>
+    <div class="spec-val">300+</div>
+    <div class="spec-note">Internet-facing refrigeration controllers identified by EAK</div>
+  </div>
+  <div class="spec-card">
+    <div class="spec-label">Attack Method</div>
+    <div class="spec-val">Default creds</div>
+    <div class="spec-note">No zero-day · weak passwords · outdated firmware · open modems</div>
+  </div>
+  <div class="spec-card">
+    <div class="spec-label">Blood Banks</div>
+    <div class="spec-val">3 targeted</div>
+    <div class="spec-note">French blood-bank cold storage compromised · public health risk</div>
+  </div>
+  <div class="spec-card">
+    <div class="spec-label">NIS2 Gap</div>
+    <div class="spec-val">SMEs out</div>
+    <div class="spec-note">Small businesses below directive thresholds · no security teams</div>
+  </div>
+  <div class="spec-card">
+    <div class="spec-label">EAK Warning</div>
+    <div class="spec-val">14 Oct 2026</div>
+    <div class="spec-note">National Cyber Security Authority alert · 2 days after French wave</div>
+  </div>
+</div>
+
+<div class="article-body">
+  
+
+  
+
+  
+  
+  <div id="lang-da" class="lang-section active" lang="da">
+    <p>Det begyndte i Frankrig i midten af oktober, da hundredvis af supermarkeder opdagede, at nogen havde pillet ved deres køle- og frysediske på afstand. Temperatur- og afrimningsindstillinger var skruet op til absurde niveauer; nogle kølerum nåede 50 °C, varer for tonsvis gik tabt, og flere butikker meldte om brand. En ny bølge fulgte natten mellem 1. og 2. november og ramte kæder i Belgien, Sverige, Holland, Irland, Italien, Luxembourg, Finland, Estland og Portugal, før Tyskland, Rumænien og Storbritannien meldte om egne hændelser. I Frankrig blev kølelagrene hos mindst tre blodbanker også ramt.</p>
+    <p>Bruxelles har slået fast, at angrebene ikke er isolerede, og lovet et fælles svar. Hvad EU ikke har gjort, er at pege på en gerningsmand – og det har ingen andre heller.</p>
+
+    <div class="pull-quote"><p>Der skulle ingen ukendt sårbarhed til. Svagheden var tusindvis af glemte enheder, som ingen anså for sikkerhedsrelevante – for et køleskab er jo ikke en server.</p></div>
+
+    <h2>Et simpelt angreb på et værdifuldt mål</h2>
+    <p>Metoden var ikke avanceret. Angriberne gik efter kølestyringer – små enheder, som teknikere bruger til at overvåge og justere udstyret på afstand – fra producenter som Danfoss, Copeland/Dixell og Carel. Mange af dem lå åbent på internettet, ofte beskyttet af standard- eller svage adgangskoder, forældet firmware eller aldrende mobilmodemmer. I Sverige sporede Coop de ramte enheder tilbage til gamle 4G-forbindelser.</p>
+    <p>Det er den ubehagelige lære. Der skulle ingen zero-day-sårbarhed til. Svagheden lå i tusindvis af glemte enheder, som ingen opfattede som en sikkerhedssag – for et køleskab er jo ikke en server.</p>
+
+    <h2>Stat, kriminelle eller hærværk?</h2>
+    <p>Hvem der står bag, er stadig uafklaret. Rumæniens cybersikkerhedschef kaldte kampagnen "semi-amatøragtig" og afviste, at en statslig aktør stod bag, men bemærkede samtidig, at ingen anden infrastruktur var kompromitteret. Andre peger på det bredere mønster af russisk hybridpres mod Europa og på tidspunktet.</p>
+    <p>Strategisk set betyder svaret mindre, end man skulle tro. Uanset hvem der står bag, er tre ting nu demonstreret: at man kan forvolde fysisk skade på tværs af et helt kontinent næsten gratis; at driftsteknologien i helt almindelige virksomheder står vidt åben; og at skridtet fra supermarkeder til blodbanker – fra gene til folkesundhed – er kort. En statslig aktør, der følger med, har netop fået en gratis rekognosceringsrapport om Europas robusthed.</p>
+
+    <div class="pull-quote"><p>En statslig aktør, der følger med, har netop fået en gratis rekognosceringsrapport om Europas robusthed.</p></div>
+
+    <h2>Grækenlands sårbarhed</h2>
+    <p>Grækenland er ikke gået fri. Den nationale cybersikkerhedsmyndighed (EAK) advarede om sårbarheder i kommercielle kølestyringer allerede den 14. oktober, to dage efter angrebene i Frankrig. Siden har myndigheden fundet over 300 af den slags styringer i landet, som er eksponeret mod internettet. Tallet viser eksponering, ikke bekræftede angreb, og pr. 5. november var ingen hændelse formelt indberettet. Servicemontører har dog meldt om uautoriserede ændringer af køleindstillinger i fødevarebutikker, især slagterforretninger.</p>
+    <p>Myndighedens råd er fornuftige: Tag styringerne af det offentlige internet, brug VPN hvor fjernadgang ikke kan undgås, skift standardadgangskoder, slå flerfaktorgodkendelse til, opdater eller udskift udstyr uden support, og tjek hvilke eksterne teknikere der har adgang.</p>
+
+    <h2>Hullet NIS2 ikke lukker</h2>
+    <p>Her ligger det strukturelle problem. EU's NIS2-direktiv har hævet kravene til de store aktører inden for energi, transport, sundhed og fødevaredistribution. Men de fleste af de over 300 eksponerede systemer tilhører formentlig små og mellemstore virksomheder – slagteren på hjørnet, supermarkedet på øen – og mange af dem ligger under direktivets tærskler. De har intet sikkerhedsteam, er afhængige af eksterne teknikere og ved ofte ikke engang, at deres udstyr er online.</p>
+    <p>I et land, hvor øernes fødevareforsyning hviler på lange og skrøbelige kølekæder, og hvor sommervarmen kan gøre et kølenedbrud til en sundhedsrisiko på få timer, er det ikke et randproblem.</p>
+
+    <h2>Hvad Grækenland bør gøre nu</h2>
+    <ul class="policy-list">
+      <li><strong>Find og varsl.</strong> EAK ved allerede, hvor de eksponerede styringer står. Næste skridt er at kontakte ejerne direkte via handelskamre og servicefirmaer – ikke kun via offentlige advarsler.</li>
+      <li><strong>Stil krav til leverandører og installatører.</strong> Udstyr skal leveres sikret fra start, uden offentlig eksponering og uden standardadgangskoder.</li>
+      <li><strong>Tag driftsteknologien med i NIS2-tilsynet.</strong> Hos virksomheder, der allerede er omfattet, bør køling, ventilation og bygningsstyring revideres på linje med it.</li>
+      <li><strong>Beskyt sundhedssektoren først.</strong> Hændelserne i de franske blodbanker bør føre til et øjeblikkeligt eftersyn af kølelagre på græske hospitaler, i blodbanker og i lægemiddeldistributionen.</li>
+      <li><strong>Øv scenariet.</strong> Et koordineret angreb på kølekæden under en hedebølge hører hjemme i de nationale kriseøvelser.</li>
+    </ul>
+
+    <h2>Konklusion</h2>
+    <p>Europas "fryserkrig" er ikke i sig selv en strategisk katastrofe. Det er en billig advarsel. Den næste aktør, der udnytter de samme svagheder, kan være langt mindre amatøragtig – og kan vælge et tidspunkt, hvor skaden gør mest ondt. Grækenland har tallene til at handle, før det sker. Det bør landet gøre.</p>
+  </div>
+  
+</div>
+
+<div class="sources">
+  <div class="sources-title">Sources</div>
+  <p>Al Jazeera — EU urges action as Germany, Romania and UK report supermarket cyberattacks (4 November 2026)</p>
+  <p>Al Jazeera — Freezers in Sweden, Belgium overheat following possible cyberattacks (2 November 2026)</p>
+  <p>ΣΚΑΪ / ΑΠΕ-ΜΠΕ — Κυβερνοεπιθέσεις σε ψυγεία: Πάνω από 300 εκτεθειμένα συστήματα στην Ελλάδα (6 November 2026)</p>
+  <p>INCIBE-CERT — Cyber incidents affect supermarket refrigeration systems across several European countries (2026)</p>
+  <p>Chatham House — Europe faces faster cyberattacks than ever (10 November 2026)</p>
+</div>
+
+<section class="xw" id="fb-next"><div class="hd"><h2>Læs videre</h2><a href="/da/archive.html">Alle artikler</a></div><div class="xg g3"><a class="xc" href="/da/europe-2027-next-phase-hybrid-threats-strategic-outlook.html"><div class="pic"><img src="/assets/thumbs/hyb27-hero.jpg" alt="" loading="lazy"></div><span class="xk">Forklaret</span><h3>Europa 2027: Den næste fase af hybride trusler</h3><span class="xd">24. december 2026</span></a><a class="xc" href="/da/real-estate-national-security-europe-strategic-challenge-lithuania-greece-border-areas-analysis.html"><div class="pic"><img src="/assets/thumbs/realsec-hero.jpg" alt="" loading="lazy"></div><span class="xk">Forklaret</span><h3>Fast ejendom og national sikkerhed: Europas nye strategiske udfordring</h3><span class="xd">24. december 2026</span></a><a class="xc" href="/da/europe-defence-industry-under-threat-industrial-security-hybrid-threats-analysis.html"><div class="pic"><img src="/assets/thumbs/indsec-hero.jpg" alt="" loading="lazy"></div><span class="xk">Forklaret</span><h3>Europas forsvarsindustri i søgelyset: den nye udfordring for industriel sikkerhed</h3><span class="xd">22. december 2026 · Opdateret 24. december</span></a></div></section><footer id="fbf"><div class="xw"><b>Frontline Brief</b><a href="/da/archive.html">Alle artikler</a><a href="/da/about.html">Om</a><a href="/da/standards.html">Redaktionelle principper</a><a href="/da/strategic-monitor.html">Strategic Monitor</a><a href="/da/strategic-risk-outlook-2027.html">Strategic Risk Outlook 2027</a><small class="so"><a href="https://www.linkedin.com/company/130864114/" rel="noopener">LinkedIn</a><a href="https://x.com/Front_LineBrief" rel="noopener">X</a><a href="https://instagram.com/front_line_brief" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@front_line_brief" rel="noopener">TikTok</a></small><small>© 2026–2027. Uafhængig analyse af Nikolaos Chouridis. Uden tilknytning til nogen regering.</small></div></footer>
+
+<script>let cIndex=0;function cgo(i){cIndex=i;document.getElementById('ctrack').style.transform='translateX(-'+(i*50)+'%)';document.querySelectorAll('.cdot').forEach((d,j)=>d.classList.toggle('active',j===i));}function cmove(dir){cIndex=(cIndex+dir+2)%2;cgo(cIndex);}</script>
+<script>
+const H81={"en": {"title": "Europe's Freezer War: Hackers Hit the Cold Chain — and Greece Is Exposed", "sub": "A wave of cyberattacks on supermarket refrigeration has spread to at least eleven European countries. No one has claimed it, and the culprits may well be amateurs. That is precisely the problem. Greece has 300+ exposed controllers.", "date": "15 November 2026", "cat": "Cybersecurity"}, "el": {"title": "Ο «πόλεμος των ψυγείων» στην Ευρώπη: οι χάκερ χτυπούν την αλυσίδα ψύξης — και η Ελλάδα είναι εκτεθειμένη", "sub": "Το κύμα κυβερνοεπιθέσεων σε ψυκτικούς θαλάμους σούπερ μάρκετ έχει αγγίξει τουλάχιστον έντεκα ευρωπαϊκές χώρες. Κανείς δεν το έχει αναλάβει και οι δράστες ίσως είναι ερασιτέχνες. Η Ελλάδα έχει 300+ εκτεθειμένους ελεγκτές.", "date": "15 Νοεμβρίου 2026", "cat": "Κυβερνοασφάλεια"}, "fr": {"title": "La « guerre des congélateurs » en Europe : des pirates frappent la chaîne du froid — et la Grèce est exposée", "sub": "Une vague de cyberattaques contre la réfrigération des supermarchés a touché au moins onze pays européens. Personne ne l'a revendiquée, et les auteurs sont peut-être des amateurs. C'est justement le problème. Plus de 300 régulateurs exposés en Grèce.", "date": "15 novembre 2026", "cat": "Cybersécurité"}, "da": {"title": "Europas fryserkrig: Hackere rammer kølekæden – og Grækenland er udsat", "sub": "En bølge af cyberangreb på supermarkeders køling har ramt mindst elleve europæiske lande. Ingen har taget ansvaret, og gerningsmændene kan være amatører. Det er netop problemet. Over 300 eksponerede styringer i Grækenland.", "date": "15. november 2026", "cat": "Cybersikkerhed"}, "sv": {"title": "Europas frysarkrig: Hackare slår mot kylkedjan – och Grekland är exponerat", "sub": "En våg av cyberattacker mot butikers kylsystem har nått minst elva europeiska länder. Ingen har tagit på sig ansvaret, och förövarna kan vara amatörer. Det är just det som är problemet. Över 300 exponerade styrningar i Grekland.", "date": "15 november 2026", "cat": "Cybersäkerhet"}};const H81EN={title:document.getElementById('h81-title').innerHTML,sub:document.getElementById('h81-sub').textContent};
+document.querySelectorAll('.lt').forEach(b=>b.addEventListener('click',()=>{const l=b.getAttribute('onclick').match(/'(\w+)'/)[1];const h=H81[l];
+document.getElementById('h81-title').innerHTML=l==='en'?H81EN.title:h.title;document.getElementById('h81-sub').textContent=l==='en'?H81EN.sub:h.sub;
+document.getElementById('h81-date').textContent=h.date;document.getElementById('h81-cat').textContent=h.cat;}));
+</script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;b5dc2ef468f04958957748a9eec060e4&quot;}"></script><!-- End Cloudflare Web Analytics -->
+<script src="assets/home.js"></script><script src="assets/fb.js"></script>
+
+
+</body></html>
